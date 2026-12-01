@@ -1,2259 +1,2304 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Merakime Solutions | Quality Signal-Based Leads for Realtors in North America</title>
-  <meta name="description" content="Merakime Solutions helps realtors find quality leads across North America from real people publicly announcing they are buying, selling, or moving." />
-
-  <!-- Browser Tab Favicon (Matches the MerakiMe Brand SVG Logo) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 84'%3E%3Crect width='84' height='84' rx='18' fill='%23000000'/%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='64' x2='84' y2='20' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%231340DF'/%3E%3Cstop offset='50%25' stop-color='%23651DC2'/%3E%3Cstop offset='100%25' stop-color='%23FBBF30'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M12 56V26L27 42L42 26L57 42L72 26V56' fill='none' stroke='url(%23g)' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='42' cy='58' r='4.5' fill='%23FBBF30'/%3E%3C/svg%3E" />
-
-  <!-- Google Fonts: Lexend Deca & Work Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;500;600;700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MerakiMe Solutions · Creator Partnerships Agency</title>
+  <meta name="description" content="MerakiMe Solutions uses AI to find the right YouTube, Instagram and TikTok creators for brands that sell online, with a suggested bid and potential return for each.">
+  <meta property="og:title" content="MerakiMe Solutions · Creator Partnerships Agency">
+  <meta property="og:description" content="MerakiMe Solutions uses AI to find the right YouTube, Instagram and TikTok creators for brands that sell online, with a suggested bid and potential return for each.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#FFFDF5">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' gradientUnits='userSpaceOnUse' x1='0' y1='64' x2='64' y2='0'%3E%3Cstop offset='0' stop-color='%231340DF'/%3E%3Cstop offset='0.55' stop-color='%23651DC2'/%3E%3Cstop offset='1' stop-color='%23FBBF30'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Cpath d='M13 52V15L32 36L51 15V52' fill='none' stroke='%23FFFDF5' stroke-width='7' stroke-linejoin='round'/%3E%3Cpath d='M22 52V37L32 48L42 37V52' fill='none' stroke='%23FBBF30' stroke-width='4.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;500;600&family=Work+Sans:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
   <style>
-    /* ==========================================================================
-       1. BRAND KIT VARIABLES (Easy to customize)
-       ========================================================================== */
     :root {
-      /* Brand Colors */
-      --rich-black: #000000;
-      --antique-white: #FFFDF5;
-      --surface-white: #FFFFFF;
-      --electric-blue: #1340DF;
-      --vibrant-purple: #651DC2;
-      --amber-gold: #FBBF30;
-      --amber-gold-hover: #eab020;
-
-      /* Neutrals derived from palette */
-      --text-muted: #4A4A46;
-      --border-light: #E6E2D3;
-      --dark-card: #111114;
-      --dark-border: #26262C;
-
-      /* Brand 45-degree Gradient */
+      --black: #000000;
+      --bg: #FFFDF5;
+      --bg-alt: #F6F1E1;
+      --white: #FFFFFF;
+      --blue: #1340DF;
+      --purple: #651DC2;
+      --amber: #FBBF30;
+      --text-secondary: rgba(0, 0, 0, 0.72);
+      --border: rgba(0, 0, 0, 0.10);
       --brand-gradient: linear-gradient(45deg, #1340DF 0%, #651DC2 50%, #FBBF30 100%);
-
-      /* Typography */
-      --font-heading: 'Lexend Deca', sans-serif;
-      --font-body: 'Work Sans', sans-serif;
-
-      /* Layout */
-      --max-width: 1120px;
-      --radius-sm: 8px;
-      --radius-md: 14px;
-      --radius-lg: 20px;
+      --text-gradient: linear-gradient(45deg, #1340DF, #651DC2);
+      --font-display: 'Lexend Deca', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Work Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --container-max: 1160px;
+      --header-height: 76px;
+      --radius-card: 16px;
+      --radius-input: 12px;
+      --radius-pill: 9999px;
+      --transition: 200ms ease;
     }
 
-    /* ==========================================================================
-       2. RESET & BASE STYLES
-       ========================================================================== */
     *, *::before, *::after {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     html {
       scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
     }
 
     body {
-      background-color: var(--antique-white);
-      color: var(--rich-black);
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--black);
       font-family: var(--font-body);
       font-weight: 400;
-      font-size: 18px;
+      font-size: clamp(1.0625rem, 1.03rem + 0.12vw, 1.125rem);
       line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
     img, svg {
-      max-width: 100%;
       display: block;
+      max-width: 100%;
     }
 
     a {
-      color: var(--electric-blue);
-      text-decoration: none;
-      transition: opacity 0.2s ease, color 0.2s ease;
+      color: var(--blue);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
     }
 
     a:hover {
-      opacity: 0.85;
+      color: var(--purple);
     }
 
-    .container {
-      width: 100%;
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 24px;
+    :focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 3px;
     }
 
-    section {
-      padding: 88px 0;
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 1000;
+      background: var(--black);
+      color: var(--bg);
+      padding: 12px 18px;
+      border-radius: var(--radius-input);
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 14px;
+      text-decoration: none;
     }
 
-    .is-hidden {
-      display: none !important;
+    .skip-link:focus {
+      top: 16px;
     }
 
-    /* Typography Hierarchy per Brand Kit */
+    /* Typography */
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--font-display);
+      color: inherit;
+    }
+
     h1 {
-      font-family: var(--font-heading);
       font-weight: 600;
-      font-size: clamp(2.25rem, 5vw, 3.75rem); /* Scales up to 60px */
-      line-height: 1.12;
-      letter-spacing: -0.025em;
-      color: var(--rich-black);
+      font-size: clamp(2.25rem, 1.45rem + 2.8vw, 3.75rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
     }
 
     h2 {
-      font-family: var(--font-heading);
       font-weight: 400;
-      font-size: clamp(1.85rem, 3.8vw, 2.75rem); /* Scales up to 44px */
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-      margin-bottom: 24px;
+      font-size: clamp(1.75rem, 1.25rem + 1.8vw, 2.75rem);
+      line-height: 1.15;
+      letter-spacing: -0.015em;
     }
 
     h3 {
-      font-family: var(--font-heading);
       font-weight: 500;
-      font-size: 20px;
-      line-height: 1.35;
-      margin-bottom: 10px;
+      font-size: clamp(1.125rem, 1.06rem + 0.25vw, 1.25rem);
+      line-height: 1.3;
     }
 
-    .accent-quote {
+    p {
+      margin: 0;
+    }
+
+    .gradient-text {
+      background: var(--text-gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .eyebrow {
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 14px;
+      line-height: 1.4;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--blue);
+      margin-bottom: 14px;
+    }
+
+    .accent-line {
       font-family: var(--font-body);
       font-weight: 300;
       font-style: italic;
-      font-size: clamp(1.35rem, 2.5vw, 1.75rem); /* Scales up to 28px */
+      font-size: clamp(1.375rem, 1.15rem + 0.8vw, 1.75rem);
       line-height: 1.4;
-      color: var(--electric-blue);
     }
 
-    .caption {
+    .small-print {
       font-family: var(--font-body);
       font-weight: 300;
       font-size: 14px;
-      line-height: 1.5;
-      color: var(--text-muted);
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    /* Layout & Sections */
+    .container {
+      width: 100%;
+      max-width: calc(var(--container-max) + 48px);
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    section {
+      padding-top: 64px;
+      padding-bottom: 64px;
+      scroll-margin-top: calc(var(--header-height) + 12px);
+    }
+
+    @media (min-width: 900px) {
+      section {
+        padding-top: 96px;
+        padding-bottom: 96px;
+      }
+    }
+
+    .section-light {
+      background-color: var(--bg);
+    }
+
+    .section-alt {
+      background-color: var(--bg-alt);
+    }
+
+    .section-dark {
+      background-color: var(--black);
+      color: var(--bg);
+    }
+
+    .section-dark .eyebrow {
+      color: var(--amber);
+    }
+
+    .section-dark .section-header .intro {
+      color: rgba(255, 253, 245, 0.78);
+    }
+
+    .section-header {
+      margin-bottom: 40px;
+    }
+
+    .section-header .intro {
+      margin-top: 16px;
+      max-width: 640px;
+      color: var(--text-secondary);
     }
 
     /* Buttons */
-    .btn-cta {
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background-color: var(--amber-gold);
-      color: var(--rich-black);
-      font-family: var(--font-heading);
-      font-weight: 600;
-      font-size: 16px;
-      min-height: 44px;
-      padding: 15px 28px;
-      border-radius: var(--radius-sm);
-      border: 2px solid var(--rich-black);
-      box-shadow: 4px 4px 0 var(--rich-black);
-      cursor: pointer;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 1.2;
+      padding: 16px 28px;
+      border-radius: var(--radius-pill);
       text-decoration: none;
-      white-space: nowrap;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition), color var(--transition);
     }
 
-    .btn-cta:hover {
-      background-color: var(--amber-gold-hover);
-      transform: translate(-2px, -2px);
-      box-shadow: 6px 6px 0 var(--rich-black);
-      opacity: 1;
+    .btn-primary {
+      background-color: var(--amber);
+      color: var(--black);
+      border-color: var(--amber);
     }
 
-    .btn-cta:active {
-      transform: translate(1px, 1px);
-      box-shadow: 2px 2px 0 var(--rich-black);
+    .btn-primary:hover {
+      color: var(--black);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(251, 191, 48, 0.38);
     }
 
-    .btn-cta:focus-visible {
-      outline: none;
-      box-shadow: 0 0 0 3px rgba(19, 64, 223, 0.35), 4px 4px 0 var(--rich-black);
-    }
-
-    .btn-cta:disabled {
+    .btn-primary:disabled {
       opacity: 0.7;
       cursor: not-allowed;
       transform: none;
-      box-shadow: 4px 4px 0 var(--rich-black);
+      box-shadow: none;
     }
 
-    .btn-cta--sm {
-      padding: 10px 20px;
-      font-size: 14px;
-      box-shadow: 3px 3px 0 var(--rich-black);
-    }
-
-    /* Secondary Button (White bg, 2px black border, same shadow & hover lift) */
     .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background-color: var(--surface-white);
-      color: var(--rich-black);
-      font-family: var(--font-heading);
-      font-weight: 600;
-      font-size: 16px;
-      min-height: 44px;
-      padding: 13px 24px;
-      border-radius: var(--radius-sm);
-      border: 2px solid var(--rich-black);
-      box-shadow: 4px 4px 0 var(--rich-black);
-      cursor: pointer;
-      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
-      text-decoration: none;
+      background-color: transparent;
+      color: var(--black);
+      border-color: var(--black);
     }
 
     .btn-secondary:hover {
-      background-color: var(--antique-white);
-      transform: translate(-2px, -2px);
-      box-shadow: 6px 6px 0 var(--rich-black);
-      opacity: 1;
+      background-color: var(--black);
+      color: var(--bg);
+      transform: translateY(-2px);
     }
 
-    .btn-secondary:active {
-      transform: translate(1px, 1px);
-      box-shadow: 2px 2px 0 var(--rich-black);
+    .btn-sm {
+      font-size: 15px;
+      padding: 10px 18px;
     }
 
-    .btn-secondary:focus-visible {
-      outline: none;
-      box-shadow: 0 0 0 3px rgba(19, 64, 223, 0.35), 4px 4px 0 var(--rich-black);
-    }
-
-    .btn-secondary:disabled {
-      opacity: 0.7;
-      cursor: not-allowed;
-      transform: none;
-    }
-
-    /* Gradient Accent Bar */
-    .brand-bar {
-      height: 5px;
+    .btn-full {
       width: 100%;
-      background: var(--brand-gradient);
     }
 
-    /* ==========================================================================
-       3. HEADER (Section 1)
-       ========================================================================== */
+    /* Cards & Chips */
+    .card {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 28px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background-color: var(--white);
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 1.3;
+      padding: 8px 16px;
+      color: var(--black);
+    }
+
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .icon-circle {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: rgba(19, 64, 223, 0.08);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--blue);
+    }
+
+    .icon-circle svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+
+    /* Sticky Header */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(255, 253, 245, 0.96);
+      background-color: rgba(255, 253, 245, 0.94);
       backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-light);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid transparent;
+      transition: border-color var(--transition);
+    }
+
+    .site-header.is-scrolled {
+      border-bottom-color: var(--border);
     }
 
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
-      padding: 14px 0;
+      gap: 12px;
+      min-height: var(--header-height);
+      padding-top: 12px;
+      padding-bottom: 12px;
     }
 
-    .brand-lockup {
-      display: flex;
+    .brand {
+      display: inline-flex;
       align-items: center;
-      gap: 18px;
-      color: var(--rich-black);
+      gap: 10px;
       text-decoration: none;
-    }
-
-    .brand-lockup:hover {
-      opacity: 1;
-    }
-
-    /* Stacked MerakiMe wordmark with custom SVG logo mark underneath */
-    .logo-stack {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
+      color: var(--black);
       flex-shrink: 0;
     }
 
-    .logo-wordmark {
-      font-family: var(--font-heading);
-      font-weight: 700;
+    .brand:hover {
+      color: var(--black);
+    }
+
+    .brand-header {
+      padding: 7px 15px 7px 11px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #1340DF 0%, #651DC2 54%, #FBBF30 100%);
+      color: var(--bg);
+      box-shadow: 0 2px 10px rgba(19, 64, 223, 0.20);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .brand-header:hover {
+      color: var(--bg);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(19, 64, 223, 0.28);
+    }
+
+    .brand-header .brand-mark {
+      width: 30px;
+      height: 30px;
+    }
+
+    .brand-header .brand-wordmark {
       font-size: 20px;
-      line-height: 1;
-      letter-spacing: -0.03em;
-      color: var(--rich-black);
+      color: var(--bg);
     }
 
-    .logo-wordmark span {
-      background: var(--brand-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .header-divider {
-      width: 1px;
+    .brand-mark {
+      width: 36px;
       height: 36px;
-      background-color: var(--border-light);
       flex-shrink: 0;
     }
 
-    .header-tagline-group {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-    }
-
-    .header-title {
-      font-family: var(--font-heading);
+    .brand-wordmark {
+      font-family: var(--font-display);
       font-weight: 600;
-      font-size: 15px;
-      line-height: 1.25;
-      color: var(--rich-black);
+      font-size: 22px;
+      letter-spacing: -0.01em;
+      line-height: 1;
     }
 
-    .header-subtitle {
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-desktop a {
+      color: var(--black);
+      text-decoration: none;
       font-family: var(--font-body);
       font-weight: 400;
-      font-size: 13.5px;
-      line-height: 1.3;
-      color: var(--text-muted);
+      font-size: 16px;
+      transition: color var(--transition);
     }
 
-    /* ==========================================================================
-       4. HERO (Section 2)
-       ========================================================================== */
+    .nav-desktop a:hover {
+      color: var(--blue);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--white);
+      color: var(--black);
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .menu-toggle svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      fill: none;
+    }
+
+    .nav-mobile {
+      display: none;
+      border-top: 1px solid var(--border);
+      background-color: var(--bg);
+      padding: 16px 24px 24px;
+    }
+
+    .nav-mobile.is-open {
+      display: block;
+    }
+
+    .nav-mobile ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .nav-mobile a {
+      display: block;
+      padding: 10px 4px;
+      color: var(--black);
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 17px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .nav-mobile li:last-child a {
+      border-bottom: none;
+    }
+
+    @media (min-width: 900px) {
+      .nav-desktop {
+        display: flex;
+      }
+
+      .menu-toggle,
+      .nav-mobile {
+        display: none !important;
+      }
+
+      .header-actions .btn-sm {
+        font-size: 16px;
+        padding: 12px 22px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand-header {
+        padding: 6px 10px 6px 8px;
+        gap: 7px;
+      }
+
+      .brand-header .brand-wordmark {
+        font-size: 17px;
+      }
+
+      .brand-header .brand-mark {
+        width: 24px;
+        height: 24px;
+      }
+
+      .header-actions .btn-sm {
+        font-size: 13px;
+        padding: 9px 12px;
+      }
+    }
+
+    /* Hero */
     .hero {
-      padding: 92px 0 84px;
       position: relative;
       overflow: hidden;
+      padding-top: 48px;
+      padding-bottom: 64px;
     }
 
-    .hero-content {
-      max-width: 820px;
+    @media (min-width: 900px) {
+      .hero {
+        padding-top: 72px;
+        padding-bottom: 88px;
+      }
     }
 
-    .hero-badge {
-      display: inline-block;
-      font-family: var(--font-heading);
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--vibrant-purple);
-      background: rgba(101, 29, 194, 0.08);
-      border: 1px solid rgba(101, 29, 194, 0.22);
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 24px;
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px;
+      right: -120px;
+      width: min(760px, 95vw);
+      height: min(760px, 95vw);
+      background: var(--brand-gradient);
+      opacity: 0.12;
+      filter: blur(90px);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
     }
 
-    .hero-subhead {
-      margin-top: 24px;
-      margin-bottom: 36px;
-      max-width: 680px;
-      color: var(--text-muted);
-      font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 56px;
+      }
+    }
+
+    .hero-subline {
+      margin-top: 22px;
+      font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem);
+      line-height: 1.55;
+      color: var(--text-secondary);
+      max-width: 560px;
     }
 
     .hero-actions {
+      margin-top: 32px;
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
+      flex-wrap: wrap;
       gap: 14px;
     }
 
-    /* ==========================================================================
-       5. TRUST STRIP (Section 3)
-       ========================================================================== */
+    .hero-micro {
+      margin-top: 14px;
+      font-weight: 300;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .hero-card {
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 44px rgba(19, 64, 223, 0.08);
+    }
+
+    .hero-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--brand-gradient);
+    }
+
+    .hero-card-title {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 1.3;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-pointers {
+      list-style: none;
+      margin: 20px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .hero-pointers li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 17px;
+      line-height: 1.45;
+    }
+
+    .hero-pointers .check-mini {
+      margin-top: 3px;
+    }
+
+    .hero-card-caption {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Trust strip */
     .trust-strip {
-      background-color: var(--rich-black);
-      color: var(--antique-white);
-      padding: 26px 0;
-      border-top: 1px solid var(--dark-border);
-      border-bottom: 1px solid var(--dark-border);
+      background-color: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding-top: 22px;
+      padding-bottom: 22px;
     }
 
     .trust-list {
       list-style: none;
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 16px;
-      align-items: center;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px 16px;
     }
 
-    .trust-item {
-      display: flex;
+    .trust-list li {
+      display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-family: var(--font-heading);
+      gap: 8px;
+      font-family: var(--font-display);
       font-weight: 500;
       font-size: 14px;
-      line-height: 1.35;
+      white-space: nowrap;
     }
 
-    .trust-dot {
-      flex-shrink: 0;
+    .check-mini {
       width: 20px;
       height: 20px;
       border-radius: 50%;
-      background: rgba(251, 191, 48, 0.16);
-      color: var(--amber-gold);
+      background-color: rgba(19, 64, 223, 0.10);
+      color: var(--blue);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      font-size: 12px;
-      font-weight: 700;
+      flex-shrink: 0;
     }
 
-    /* ==========================================================================
-       6. THE PROBLEM (Section 4)
-       ========================================================================== */
-    .problem-section {
-      background-color: var(--antique-white);
-      border-bottom: 1px solid var(--border-light);
+    .check-mini svg {
+      width: 13px;
+      height: 13px;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
     }
 
-    .problem-inner {
-      max-width: 780px;
-    }
-
-    .problem-copy {
-      color: var(--text-muted);
-      margin-bottom: 28px;
-      font-size: 19px;
-    }
-
-    .problem-closing {
-      border-left: 4px solid var(--electric-blue);
-      padding-left: 20px;
-    }
-
-    /* ==========================================================================
-       7. HOW IT WORKS (Section 5)
-       ========================================================================== */
-    .steps-grid {
+    /* Problem */
+    .grid-2 {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 28px;
-      margin-top: 40px;
+      grid-template-columns: 1fr;
+      gap: 24px;
     }
 
-    .step-card {
-      background: var(--surface-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
+    @media (min-width: 760px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .problem-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .problem-card p {
+      color: var(--text-secondary);
+    }
+
+    .our-fix {
+      margin-top: 4px;
+      color: var(--blue) !important;
+      font-weight: 400;
+    }
+
+    .our-fix strong {
+      font-family: var(--font-display);
+      font-weight: 500;
+    }
+
+    .stats-grid {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 760px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .stat-block {
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 24px 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .stat-block::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--brand-gradient);
+    }
+
+    .stat-text {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 19px;
+      line-height: 1.4;
+      color: var(--black);
+    }
+
+    .stat-source {
+      margin-top: 10px;
+    }
+
+    /* Difference (Rich Black) */
+    .diff-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 760px) {
+      .diff-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .diff-card {
+      border-radius: var(--radius-card);
       padding: 32px 28px;
       position: relative;
+      overflow: hidden;
     }
 
-    .step-number {
+    .diff-card-muted {
+      background-color: rgba(255, 253, 245, 0.05);
+      border: 1px solid rgba(255, 253, 245, 0.14);
+      color: rgba(255, 253, 245, 0.78);
+    }
+
+    .diff-card-featured {
+      background-color: rgba(255, 253, 245, 0.10);
+      border: 1px solid rgba(255, 253, 245, 0.22);
+      color: var(--bg);
+    }
+
+    .diff-card-featured::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--brand-gradient);
+    }
+
+    .diff-card ul {
+      list-style: none;
+      margin: 20px 0 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .diff-card li {
+      position: relative;
+      padding-left: 22px;
+    }
+
+    .diff-card-muted li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 11px;
+      width: 8px;
+      height: 2px;
+      background-color: rgba(255, 253, 245, 0.45);
+    }
+
+    .diff-card-featured li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--amber);
+    }
+
+    .diff-closing {
+      margin-top: 44px;
+      text-align: center;
+      color: var(--bg);
+    }
+
+    /* Seven Checks */
+    .checks-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .checks-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .checks-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .check-card {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .check-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .check-num {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--blue);
+    }
+
+    .check-question {
+      color: var(--text-secondary);
+      font-size: 16px;
+    }
+
+    .check-yousee {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid rgba(0, 0, 0, 0.08);
+      font-size: 15px;
+      color: var(--black);
+    }
+
+    .check-yousee strong {
+      font-family: var(--font-display);
+      font-weight: 500;
+      color: var(--blue);
+    }
+
+    .check-cta-wrap {
+      border-radius: var(--radius-card);
+      padding: 2px;
+      background: var(--brand-gradient);
+      display: flex;
+    }
+
+    .check-cta-card {
+      background-color: var(--white);
+      border-radius: calc(var(--radius-card) - 2px);
+      padding: 28px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    /* Sample Sheet Pointers */
+    .pointer-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .pointer-card .check-mini {
+      margin-top: 4px;
+    }
+
+    .pointer-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pointer-body p {
+      color: var(--text-secondary);
+      font-size: 16px;
+    }
+
+    .sheet-footer {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+
+    /* How it works */
+    .steps-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    @media (min-width: 900px) {
+      .steps-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+
+      .steps-grid::before {
+        content: '';
+        position: absolute;
+        top: 22px;
+        left: 24px;
+        right: 24px;
+        height: 3px;
+        background: var(--brand-gradient);
+        opacity: 0.45;
+        z-index: 0;
+      }
+    }
+
+    .step-item {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-num {
       width: 44px;
       height: 44px;
-      border-radius: 10px;
+      border-radius: 50%;
       background: var(--brand-gradient);
-      color: var(--surface-white);
-      font-family: var(--font-heading);
+      color: var(--bg);
+      font-family: var(--font-display);
       font-weight: 600;
       font-size: 18px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 20px;
     }
 
-    .step-card p {
-      color: var(--text-muted);
+    .step-item p {
+      color: var(--text-secondary);
       font-size: 16px;
     }
 
-    /* ==========================================================================
-       8. WHAT A LEAD LOOKS LIKE (Section 6)
-       ========================================================================== */
-    .sample-section {
-      background-color: #F7F3E6;
-      border-top: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .lead-card {
-      background: var(--surface-white);
-      border: 2px solid var(--rich-black);
-      border-radius: var(--radius-md);
-      box-shadow: 8px 8px 0 var(--rich-black);
-      overflow: hidden;
-      margin-top: 32px;
-      max-width: 860px;
-    }
-
-    .lead-card-header {
-      background: var(--rich-black);
-      color: var(--antique-white);
-      padding: 16px 24px;
+    .deal-chips {
+      margin-top: 8px;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 8px;
     }
 
-    .lead-card-title {
-      font-family: var(--font-heading);
-      font-size: 15px;
-      font-weight: 500;
-      display: flex;
+    .deal-chips .chip {
+      font-size: 14px;
+      padding: 6px 12px;
+    }
+
+    .callout-card {
+      margin-top: 40px;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .callout-card::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--brand-gradient);
+    }
+
+    .callout-card p {
+      margin-top: 8px;
+      color: var(--text-secondary);
+    }
+
+    /* Founder */
+    .founder-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
       align-items: center;
-      gap: 10px;
     }
 
-    .lead-pill {
-      font-size: 12px;
-      font-family: var(--font-heading);
-      background: var(--amber-gold);
-      color: var(--rich-black);
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-weight: 600;
+    @media (min-width: 900px) {
+      .founder-grid {
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 64px;
+      }
     }
 
-    .lead-table {
+    .founder-photo-wrap {
+      position: relative;
+      width: 70%;
+      max-width: 380px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 900px) {
+      .founder-photo-wrap {
+        width: 100%;
+        margin: 0;
+      }
+    }
+
+    .founder-photo-frame {
+      position: absolute;
+      inset: 0;
+      transform: translate(10px, 10px);
+      border-radius: 24px;
+      border: 4px solid transparent;
+      background: var(--brand-gradient) border-box;
+      -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    .founder-photo-box {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      border-radius: 24px;
+      overflow: hidden;
+      background: var(--black);
+    }
+
+    .founder-photo-box img {
       width: 100%;
-      border-collapse: collapse;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
     }
 
-    .lead-table th,
-    .lead-table td {
-      text-align: left;
-      padding: 16px 24px;
-      border-bottom: 1px solid var(--border-light);
-      vertical-align: top;
-      font-size: 16px;
+    .founder-fallback {
+      width: 100%;
+      height: 100%;
+      background: var(--brand-gradient);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 56px;
+      color: var(--bg);
     }
 
-    .lead-table tr:last-child th,
-    .lead-table tr:last-child td {
-      border-bottom: none;
+    .founder-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
     }
 
-    .lead-table th {
-      width: 210px;
-      font-family: var(--font-heading);
-      font-weight: 500;
-      color: var(--rich-black);
-      background: #FCFBF6;
+    .founder-copy p {
+      color: var(--text-secondary);
     }
 
-    .lead-link-chip {
+    .founder-chips {
+      margin-top: 8px;
+    }
+
+    .founder-quote {
+      margin-top: 12px;
+      color: var(--black) !important;
+    }
+
+    .founder-link {
+      margin-top: 6px;
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      font-family: var(--font-heading);
-      font-size: 14px;
+      font-family: var(--font-display);
       font-weight: 500;
-      color: var(--electric-blue);
-      background: rgba(19, 64, 223, 0.08);
-      padding: 4px 12px;
-      border-radius: 6px;
+      font-size: 17px;
+      word-break: break-word;
     }
 
-    .sample-caption {
-      margin-top: 22px;
+    /* Who it is for */
+    .fit-box {
+      margin-top: 40px;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 28px;
     }
 
-    /* ==========================================================================
-       9. WHERE WE LISTEN (Section 7)
-       ========================================================================== */
-    .table-wrap {
-      overflow-x: auto;
-      margin-top: 32px;
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      background: var(--surface-white);
-    }
-
-    .data-table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-
-    .data-table thead th {
-      background: var(--rich-black);
-      color: var(--antique-white);
-      font-family: var(--font-heading);
-      font-weight: 500;
-      font-size: 15px;
-      text-align: left;
-      padding: 16px 22px;
-    }
-
-    .data-table tbody td {
-      padding: 16px 22px;
-      border-bottom: 1px solid var(--border-light);
-      font-size: 16px;
-      vertical-align: middle;
-    }
-
-    .data-table tbody tr:last-child td {
-      border-bottom: none;
-    }
-
-    .data-table tbody tr:nth-child(even) {
-      background: #FCFBF7;
-    }
-
-    .platform-name {
-      font-family: var(--font-heading);
-      font-weight: 500;
-      color: var(--rich-black);
-      white-space: nowrap;
-    }
-
-    /* ==========================================================================
-       10. WHO WE FIND (Section 8)
-       ========================================================================== */
-    .cards-3 {
+    .fit-list {
+      list-style: none;
+      margin: 18px 0 0;
+      padding: 0;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
-      margin-top: 36px;
+      grid-template-columns: 1fr;
+      gap: 14px 28px;
     }
 
-    .audience-card {
-      background: var(--surface-white);
-      border: 1px solid var(--border-light);
-      border-top: 4px solid var(--electric-blue);
-      border-radius: var(--radius-md);
-      padding: 28px 24px;
+    @media (min-width: 760px) {
+      .fit-list {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
-    .audience-card:nth-child(2) {
-      border-top-color: var(--vibrant-purple);
-    }
-
-    .audience-card:nth-child(3) {
-      border-top-color: var(--amber-gold);
-    }
-
-    .audience-card p {
-      color: var(--text-muted);
-      font-size: 16px;
-    }
-
-    .who-footnote {
-      margin-top: 28px;
-      padding: 20px 24px;
-      background: var(--surface-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-sm);
-      color: var(--rich-black);
-      font-size: 16.5px;
-    }
-
-    /* ==========================================================================
-       11. WHY MERAKIME (Section 9)
-       ========================================================================== */
-    .why-section {
-      background-color: var(--rich-black);
-      color: var(--antique-white);
-    }
-
-    .why-section h2 {
-      color: var(--antique-white);
-    }
-
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 22px;
-      margin-top: 36px;
-    }
-
-    .why-card {
-      background: var(--dark-card);
-      border: 1px solid var(--dark-border);
-      border-radius: var(--radius-md);
-      padding: 28px 24px;
-    }
-
-    .why-card h3 {
-      color: var(--amber-gold);
-    }
-
-    .why-card p {
-      color: #D8D6CE;
-      font-size: 16px;
-    }
-
-    /* ==========================================================================
-       12. MONTHLY PACKAGES (Section 10 - Aligned Table Layout)
-       ========================================================================== */
-    .packages-table {
-      table-layout: fixed;
-      min-width: 680px;
-    }
-
-    .packages-table col.col-feature {
-      width: 34%;
-    }
-
-    .packages-table col.col-tier {
-      width: 22%;
-    }
-
-    .packages-table thead th,
-    .packages-table tbody td {
-      text-align: left;
-      vertical-align: top;
-      padding: 18px 22px;
-    }
-
-    .packages-table thead th:not(:first-child),
-    .packages-table tbody td:not(:first-child) {
-      border-left: 1px solid var(--border-light);
-    }
-
-    .packages-table thead th:not(:first-child) {
-      border-left-color: var(--dark-border);
-    }
-
-    .packages-table tbody td:first-child {
-      font-family: var(--font-heading);
-      font-weight: 500;
-      color: var(--rich-black);
-    }
-
-    .packages-lead-count {
-      font-family: var(--font-heading);
-      font-weight: 600;
-      font-size: 24px;
-      line-height: 1.2;
-      color: var(--electric-blue);
-    }
-
-    .packages-note {
-      margin-top: 18px;
-      color: var(--text-muted);
-      font-size: 16px;
-    }
-
-    /* ==========================================================================
-       13. FAQ (Section 11)
-       ========================================================================== */
-    .faq-section {
-      background-color: #F7F3E6;
-      border-top: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .faq-list {
-      max-width: 820px;
-      margin-top: 32px;
+    .fit-list li {
       display: flex;
-      flex-direction: column;
+      align-items: flex-start;
       gap: 12px;
     }
 
+    .fit-list .check-mini {
+      margin-top: 4px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-width: 820px;
+    }
+
     .faq-item {
-      background: var(--surface-white);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-sm);
-      padding: 0 22px;
+      background-color: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      transition: border-color var(--transition);
+    }
+
+    .faq-item[open] {
+      border-color: rgba(19, 64, 223, 0.35);
     }
 
     .faq-item summary {
       list-style: none;
       cursor: pointer;
-      padding: 20px 0;
-      font-family: var(--font-heading);
-      font-weight: 500;
-      font-size: 18px;
+      padding: 22px 26px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: clamp(1.0625rem, 1.02rem + 0.2vw, 1.1875rem);
+      line-height: 1.35;
     }
 
     .faq-item summary::-webkit-details-marker {
       display: none;
     }
 
-    .faq-item summary::after {
-      content: "+";
-      font-size: 22px;
-      color: var(--electric-blue);
-      font-weight: 400;
+    .faq-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: rgba(19, 64, 223, 0.08);
+      color: var(--blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       flex-shrink: 0;
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 1;
     }
 
-    .faq-item[open] summary::after {
-      content: "−";
+    .faq-icon::before {
+      content: '+';
+    }
+
+    .faq-item[open] .faq-icon::before {
+      content: '\2212';
     }
 
     .faq-answer {
-      padding-bottom: 20px;
-      color: var(--text-muted);
-      font-size: 16.5px;
-      border-top: 1px solid #F0ECE0;
-      padding-top: 14px;
+      padding: 0 26px 22px;
+      color: var(--text-secondary);
     }
 
-    /* ==========================================================================
-       14. FORM (Section 12)
-       ========================================================================== */
-    .form-section {
-      background-color: var(--antique-white);
-    }
-
-    .form-shell {
-      max-width: 740px;
-      margin: 0 auto;
-      background: var(--surface-white);
-      border: 2px solid var(--rich-black);
-      border-radius: var(--radius-lg);
-      box-shadow: 8px 8px 0 var(--rich-black);
-      padding: 44px 40px;
-    }
-
-    .form-subhead {
-      color: var(--text-muted);
-      margin-bottom: 32px;
-    }
-
-    .form-grid {
+    /* Contact / Form */
+    .contact-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: start;
     }
 
-    .form-group {
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 56px;
+      }
+    }
+
+    .contact-points {
+      list-style: none;
+      margin: 26px 0 0;
+      padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-bottom: 20px;
+      gap: 14px;
     }
 
-    .form-group.full-width {
-      grid-column: 1 / -1;
-    }
-
-    .form-label {
-      font-family: var(--font-heading);
-      font-weight: 500;
-      font-size: 15px;
-      color: var(--rich-black);
-    }
-
-    .required-star {
-      color: var(--electric-blue);
-    }
-
-    .optional-tag {
-      font-family: var(--font-body);
-      font-weight: 300;
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-left: 4px;
-    }
-
-    .form-input {
-      width: 100%;
-      padding: 13px 15px;
-      font-family: var(--font-body);
-      font-size: 16px;
-      color: var(--rich-black);
-      background: var(--antique-white);
-      border: 1.5px solid #CFCBB9;
-      border-radius: var(--radius-sm);
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .form-input:focus {
-      outline: none;
-      border-color: var(--electric-blue);
-      box-shadow: 0 0 0 3px rgba(19, 64, 223, 0.14);
-      background: var(--surface-white);
-    }
-
-    .checkbox-grid {
+    .contact-points li {
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .contact-points .check-mini {
       margin-top: 4px;
     }
 
-    .checkbox-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 9px 14px;
-      background: var(--antique-white);
-      border: 1.5px solid #CFCBB9;
-      border-radius: var(--radius-sm);
-      font-size: 15px;
-      cursor: pointer;
-      user-select: none;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
+    .contact-support {
+      margin-top: 28px;
+      color: var(--text-secondary);
     }
 
-    .checkbox-pill:hover {
-      border-color: var(--electric-blue);
+    .form-border-wrap {
+      border-radius: var(--radius-card);
+      padding: 2px;
+      background: var(--brand-gradient);
     }
 
-    .checkbox-pill input {
-      accent-color: var(--electric-blue);
-      width: 16px;
-      height: 16px;
-      cursor: pointer;
+    .form-card {
+      background-color: var(--white);
+      border-radius: calc(var(--radius-card) - 2px);
+      padding: 28px;
     }
 
-    .form-submit-wrap {
-      margin-top: 10px;
+    @media (min-width: 640px) {
+      .form-card {
+        padding: 36px;
+      }
     }
 
-    .form-submit-wrap .btn-cta {
+    #lead-form {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    #lead-form label {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 16px;
+      margin-top: 12px;
+      color: var(--black);
+    }
+
+    #lead-form label:first-of-type {
+      margin-top: 0;
+    }
+
+    #lead-form input[type="text"],
+    #lead-form input[type="email"],
+    #lead-form textarea {
       width: 100%;
-      font-size: 17px;
-      padding: 16px 28px;
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--black);
+      background-color: var(--bg);
+      border: 1px solid rgba(0, 0, 0, 0.20);
+      border-radius: var(--radius-input);
+      padding: 12px 14px;
+      transition: border-color var(--transition), box-shadow var(--transition);
     }
 
-    .form-microcopy {
-      margin-top: 14px;
+    #lead-form input[type="text"],
+    #lead-form input[type="email"] {
+      height: 48px;
+    }
+
+    #lead-form textarea {
+      min-height: 128px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    #lead-form input:focus,
+    #lead-form textarea:focus {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+      border-color: var(--blue);
+      background-color: var(--white);
+    }
+
+    #lead-form button[type="submit"] {
+      margin-top: 18px;
+      width: 100%;
+    }
+
+    .form-privacy {
+      margin-top: 12px;
       text-align: center;
     }
 
-    .form-status {
-      display: none;
-      margin-top: 24px;
-      padding: 20px 22px;
-      border-radius: var(--radius-sm);
-      font-size: 16px;
+    #form-status {
+      margin-top: 12px;
+      font-size: 15px;
+      min-height: 1.4em;
     }
 
-    .form-status.success {
-      display: block;
-      background: #EEF3FF;
-      border: 1.5px solid var(--electric-blue);
-      color: var(--rich-black);
+    #form-status.is-error {
+      color: #9E142B;
     }
 
-    .form-status.error {
-      display: block;
-      background: #FFF1F1;
-      border: 1.5px solid #C62828;
-      color: #8E1B1B;
+    .form-success-box {
+      padding: 20px 4px;
+      text-align: left;
     }
 
-    /* ==========================================================================
-       15. FOOTER (Section 13)
-       ========================================================================== */
+    .form-success-box p {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 1.45;
+      color: var(--black);
+    }
+
+    /* Footer (Rich Black) */
     .site-footer {
-      background-color: var(--rich-black);
-      color: var(--antique-white);
-      padding: 52px 0 44px;
+      background-color: var(--black);
+      color: var(--bg);
+      padding-top: 64px;
+      padding-bottom: 48px;
     }
 
-    .footer-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 20px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--dark-border);
-      margin-bottom: 24px;
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    @media (min-width: 800px) {
+      .footer-grid {
+        grid-template-columns: 1.5fr 0.8fr 1fr;
+        gap: 48px;
+      }
     }
 
     .footer-brand {
-      font-family: var(--font-heading);
-      font-weight: 600;
-      font-size: 20px;
+      color: var(--bg);
     }
 
-    .footer-links {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-size: 15px;
+    .footer-brand:hover {
+      color: var(--bg);
     }
 
-    .footer-links a {
-      color: var(--antique-white);
-    }
-
-    .footer-links a:hover {
-      color: var(--amber-gold);
-      opacity: 1;
-    }
-
-    .footer-smallprint {
-      color: #A8A69E;
-      font-weight: 300;
-      font-size: 14px;
-      line-height: 1.6;
-      max-width: 860px;
-    }
-
-    /* ==========================================================================
-       16. UNSUBSCRIBE VIEW STYLES (Shown only on /unsubscribe)
-       ========================================================================== */
-    .unsub-view {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      background-color: var(--antique-white);
-    }
-
-    .unsub-header {
-      background-color: var(--antique-white);
-      border-bottom: 1px solid var(--border-light);
-      padding: 18px 0;
-    }
-
-    .unsub-header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: flex-start;
-    }
-
-    .unsub-main {
-      flex: 1;
-      padding: 56px 24px;
-      display: flex;
-      align-items: flex-start;
-      justify-content: center;
-    }
-
-    .unsub-card {
-      width: 100%;
-      max-width: 640px;
-      background: var(--surface-white);
-      border: 2px solid var(--rich-black);
-      border-radius: var(--radius-lg);
-      box-shadow: 8px 8px 0 var(--rich-black);
-      padding: 40px 36px;
-    }
-
-    .unsub-card h1 {
-      font-family: var(--font-heading);
-      font-weight: 600;
-      font-size: clamp(1.75rem, 4.5vw, 2.25rem);
-      line-height: 1.18;
-      margin-bottom: 12px;
-    }
-
-    .unsub-card h1:focus {
-      outline: none;
-    }
-
-    .unsub-subhead {
-      color: var(--text-muted);
-      font-size: 16.5px;
-      margin-bottom: 28px;
-    }
-
-    /* Reason fieldset & full-width radio pills */
-    .reason-fieldset {
-      border: none;
-      margin-top: 24px;
-      margin-bottom: 24px;
-    }
-
-    .reason-fieldset legend {
-      font-family: var(--font-heading);
+    .footer-tagline {
+      margin-top: 14px;
+      font-family: var(--font-display);
       font-weight: 500;
       font-size: 15px;
-      color: var(--rich-black);
-      margin-bottom: 4px;
+      color: var(--bg);
     }
 
-    .reason-helper {
+    .footer-desc {
+      margin-top: 8px;
+      color: rgba(255, 253, 245, 0.72);
+      max-width: 360px;
+      font-size: 16px;
+    }
+
+    .footer-col-title {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 15px;
+      color: var(--amber);
       margin-bottom: 14px;
     }
 
-    .radio-stack {
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
       display: flex;
       flex-direction: column;
       gap: 10px;
     }
 
-    .radio-pill {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      width: 100%;
-      min-height: 44px;
-      padding: 11px 15px;
-      background: var(--antique-white);
-      border: 1.5px solid #CFCBB9;
-      border-radius: var(--radius-sm);
+    .footer-links a {
+      color: rgba(255, 253, 245, 0.84);
+      text-decoration: none;
+      font-size: 16px;
+      word-break: break-word;
+    }
+
+    .footer-links a:hover {
+      color: var(--amber);
+      text-decoration: underline;
+    }
+
+    .footer-address address {
+      font-style: normal;
+      color: rgba(255, 253, 245, 0.74);
       font-size: 15px;
-      line-height: 1.4;
-      color: var(--rich-black);
-      cursor: pointer;
-      user-select: none;
-      transition: border-color 0.15s ease, background-color 0.15s ease;
+      line-height: 1.55;
+      margin-top: 4px;
     }
 
-    .radio-pill:hover {
-      border-color: var(--electric-blue);
-    }
-
-    .radio-pill input[type="radio"] {
-      accent-color: var(--electric-blue);
-      width: 18px;
-      height: 18px;
-      flex-shrink: 0;
-      cursor: pointer;
-    }
-
-    .radio-pill:has(input[type="radio"]:checked),
-    .radio-pill.is-selected {
-      border-color: var(--electric-blue);
-      background-color: #EEF3FF;
-    }
-
-    .radio-pill:has(input[type="radio"]:focus-visible) {
-      box-shadow: 0 0 0 3px rgba(19, 64, 223, 0.18);
-    }
-
-    .other-wrap {
-      margin-top: 14px;
+    .footer-bottom {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 253, 245, 0.14);
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
     }
 
-    .other-wrap textarea {
-      resize: vertical;
-      min-height: 88px;
+    .footer-bottom .small-print {
+      color: rgba(255, 253, 245, 0.68);
     }
 
-    .unsub-error-box {
-      margin-top: 0;
-      margin-bottom: 16px;
+    /* Reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 400ms ease, transform 400ms ease;
     }
 
-    .unsub-submit-btn {
-      width: 100%;
-      font-size: 17px;
-      padding: 16px 28px;
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
     }
 
-    /* Confirmation & Second-shot panel */
-    .confirm-body {
-      color: var(--text-muted);
-      font-size: 17px;
-      margin-bottom: 12px;
-    }
-
-    .confirm-extra {
-      color: var(--text-muted);
-      font-size: 16px;
-      margin-top: 8px;
-    }
-
-    .confirm-divider {
-      border: none;
-      border-top: 1px solid var(--border-light);
-      margin: 28px 0;
-    }
-
-    .second-shot-panel {
-      background: #F7F3E6;
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 24px;
-    }
-
-    .second-shot-heading {
-      font-family: var(--font-heading);
-      font-weight: 500;
-      font-size: 16px;
-      color: var(--rich-black);
-      margin-bottom: 10px;
-    }
-
-    .second-shot-message {
-      font-size: 16px;
-      color: var(--text-muted);
-      margin-bottom: 20px;
-      line-height: 1.6;
-    }
-
-    .second-shot-status {
-      margin-top: 0;
-      font-size: 16px;
-      color: var(--rich-black);
-    }
-
-    .second-shot-error {
-      margin-top: 14px;
-    }
-
-    /* Slim footer for Unsubscribe view */
-    .unsub-footer {
-      background-color: var(--rich-black);
-      color: var(--antique-white);
-      padding: 24px 0;
-    }
-
-    .unsub-footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    /* ==========================================================================
-       17. RESPONSIVE BREAKPOINTS
-       ========================================================================== */
-    @media (max-width: 960px) {
-      .trust-list {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .steps-grid,
-      .cards-3 {
-        grid-template-columns: 1fr;
-      }
-
-      .header-subtitle {
-        font-size: 12.5px;
-      }
-    }
-
-    @media (max-width: 720px) {
-      .header-inner {
-        flex-wrap: wrap;
-        gap: 12px;
-      }
-
-      .header-divider {
-        display: none;
-      }
-
-      .brand-lockup {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 6px;
-      }
-
-      .logo-stack {
-        align-items: flex-start;
-      }
-
-      .unsub-main {
-        padding: 36px 16px;
-      }
-
-      .unsub-card {
-        padding: 28px 20px;
-      }
-    }
-
-    @media (max-width: 640px) {
-      section {
-        padding: 64px 0;
-      }
-
-      .hero {
-        padding: 64px 0 56px;
-      }
-
-      .trust-list {
-        grid-template-columns: 1fr;
-      }
-
-      .lead-table th,
-      .lead-table td {
-        display: block;
-        width: 100%;
-        padding: 12px 18px;
-      }
-
-      .lead-table th {
-        padding-bottom: 4px;
-        border-bottom: none;
-      }
-
-      .form-shell {
-        padding: 28px 20px;
-      }
-
-      .form-grid {
-        grid-template-columns: 1fr;
-        gap: 0;
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
       }
     }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ========================================================================
-       LANDING PAGE VIEW (Shown on / and all standard routes)
-       ======================================================================== -->
-  <div id="landingView">
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand brand-header" aria-label="MerakiMe Solutions home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M8 56V10L32 38L56 10V56" stroke="#FFFDF5" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M16.5 56V33L32 51.1L47.5 33V56" stroke="#FBBF30" stroke-width="3.6" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-wordmark">MerakiMe</span>
+      </a>
 
-    <!-- Top Brand Gradient Accent Line -->
-    <div class="brand-bar" aria-hidden="true"></div>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#how">How it works</a>
+        <a href="#checks">The 7 checks</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
 
-    <!-- SECTION 1: HEADER -->
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="#" class="brand-lockup" aria-label="MerakiMe Solutions Home">
-          <div class="logo-stack">
-            <span class="logo-wordmark">Meraki<span>Me</span></span>
-            <svg width="42" height="18" viewBox="0 0 84 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <defs>
-                <linearGradient id="merakimeGrad" x1="0" y1="36" x2="84" y2="0" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stop-color="#1340DF" />
-                  <stop offset="50%" stop-color="#651DC2" />
-                  <stop offset="100%" stop-color="#FBBF30" />
-                </linearGradient>
-              </defs>
-              <path d="M8 29V9L25 22L42 9L59 22L76 9V29" stroke="url(#merakimeGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
-              <circle cx="42" cy="28" r="3.5" fill="#FBBF30" />
-            </svg>
-          </div>
-
-          <span class="header-divider" aria-hidden="true"></span>
-
-          <div class="header-tagline-group">
-            <span class="header-title">Merakime Solutions</span>
-            <span class="header-subtitle">Helping realtors find quality leads across North America</span>
-          </div>
-        </a>
-
-        <a href="#sample-form" class="btn-cta btn-cta--sm">Get free sample leads</a>
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">Get a free sample</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
-    </header>
+    </div>
 
-    <main>
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile navigation">
+      <ul>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#checks">The 7 checks</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
 
-      <!-- SECTION 2: HERO -->
-      <section class="hero">
-        <div class="container">
-          <div class="hero-content">
-            <span class="hero-badge">Signal-Based Lead Generation &bull; North America</span>
-            <h1>Real Estate buyers and sellers are announcing their moves online. Find them First!</h1>
-            <p class="hero-subhead">
-              Merakime finds real people who have publicly said they are buying, selling or moving to your market. Every month you get a list with the post as proof, their profile and a tailored opener for each.
-            </p>
-            <div class="hero-actions">
-              <a href="#sample-form" class="btn-cta">Get free sample leads</a>
-              <p class="caption">Free sample for your market. Month-to-month. One realtor per market.</p>
+  <main id="main">
+    <!-- 5.2 Hero -->
+    <section id="top" class="hero section-light">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">MerakiMe Solutions · Creator Partnerships Agency</p>
+          <h1>Find creators whose audience <span class="gradient-text">actually buys</span>.</h1>
+          <p class="hero-subline">We use AI to match brands that sell online with the right creators on YouTube, Instagram and TikTok, and show you the potential sales and return on your spend before you pay anyone.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Get a free sample shortlist</a>
+            <a href="#how" class="btn btn-secondary">See how it works</a>
+          </div>
+          <p class="hero-micro">Free sample. No commitment.</p>
+        </div>
+
+        <aside class="card hero-card reveal" aria-label="What is in your free sample shortlist">
+          <p class="hero-card-title">What’s in your free sample shortlist</p>
+          <ul class="hero-pointers">
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>Creators ranked, best fit for your brand first</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>A suggested bid for every creator</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>An authenticity check on every audience</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>Potential sales and return on your spend</span>
+            </li>
+          </ul>
+          <p class="small-print hero-card-caption">Potential sales are estimates.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5.3 Trust strip -->
+    <div class="trust-strip" role="region" aria-label="Key highlights">
+      <div class="container">
+        <ul class="trust-list">
+          <li>
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <span>AI picks creators that fit your brand</span>
+          </li>
+          <li>
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <span>Pricing algorithm suggests the best bid</span>
+          </li>
+          <li>
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <span>Audience and reach checked for each creator</span>
+          </li>
+          <li>
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <span>YouTube, Instagram and TikTok</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 5.4 Problem -->
+    <section id="problem" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Why creator deals feel risky</p>
+          <h2>Four problems brands run into again and again</h2>
+          <p class="intro">Brands that work with creators name the same four problems. Each one gets a fix before you spend.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-hover problem-card reveal">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg>
+            </span>
+            <h3>Fees keep rising.</h3>
+            <p>It is hard to know what a fair price looks like.</p>
+            <p class="our-fix"><strong>Our fix:</strong> our pricing algorithm suggests the best bid for each creator, based on their audience and reach.</p>
+          </article>
+
+          <article class="card card-hover problem-card reveal">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 8c0-1.5 1.5-3 9-3s9 1.5 9 3v3c0 4.5-3.5 8-9 8s-9-3.5-9-8V8z"/><circle cx="9" cy="11" r="1.5"/><circle cx="15" cy="11" r="1.5"/><path d="M9.5 15c1.5 1 3.5 1 5 0"/></svg>
+            </span>
+            <h3>Fake audiences.</h3>
+            <p>Followers, likes and comments can be bought, and a big number does not mean real buyers.</p>
+            <p class="our-fix"><strong>Our fix:</strong> we check every creator’s comments for real, different people.</p>
+          </article>
+
+          <article class="card card-hover problem-card reveal">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 0 1 4.8.8c0 1.7-2.3 2.1-2.3 3.4"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg>
+            </span>
+            <h3>Unclear ROI.</h3>
+            <p>You are asked to pay first and guess the return later.</p>
+            <p class="our-fix"><strong>Our fix:</strong> we show potential sales and return on your spend, with assumptions you can change.</p>
+          </article>
+
+          <article class="card card-hover problem-card reveal">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H13a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h4.5"/></svg>
+            </span>
+            <h3>Sales hard to trace.</h3>
+            <p>Viewers watch a video, then search for your brand days later, and the sale never links back.</p>
+            <p class="our-fix"><strong>Our fix:</strong> we set up tracking links and discount codes for every creator.</p>
+          </article>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-block reveal">
+            <p class="stat-text">35.4% of brands name rising creator costs as their top problem with YouTube sponsorships.</p>
+            <p class="small-print stat-source">Source: Influencer Marketing Hub, 2026 benchmark report.</p>
+          </div>
+          <div class="stat-block reveal">
+            <p class="stat-text">Only 51% of brands fully understand how their agency pays creators.</p>
+            <p class="small-print stat-source">Source: Marketing Dive, 2026.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 Difference -->
+    <section class="section-dark">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">A different way to find creators</p>
+          <h2>We search the whole market, not a fixed list.</h2>
+          <p class="intro">Our AI looks across YouTube, Instagram and TikTok to find the creators best suited to your brand. Our pricing algorithm then suggests the best bid for each one, based on their audience and reach.</p>
+        </div>
+
+        <div class="diff-grid">
+          <article class="diff-card diff-card-muted reveal">
+            <h3>Most agencies</h3>
+            <ul>
+              <li>Pitch creators from their own contact list.</li>
+              <li>Your reach stops where their network stops.</li>
+            </ul>
+          </article>
+
+          <article class="diff-card diff-card-featured reveal">
+            <h3>MerakiMe</h3>
+            <ul>
+              <li>Uses AI to search the full creator market on YouTube, Instagram and TikTok.</li>
+              <li>Picks the creators best suited to your brand, scored on seven data points.</li>
+              <li>Suggests the best bid for each creator, based on audience and reach.</li>
+              <li>Shows you potential sales and return before you spend.</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="accent-line diff-closing reveal">Your reach is not limited to the people we know.</p>
+      </div>
+    </section>
+
+    <!-- 5.6 Seven checks -->
+    <section id="checks" class="section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">The 7 checks</p>
+          <h2>Seven checks on every creator</h2>
+          <p class="intro">Each creator is scored against your brand. Here is what we look at, and what you will see, in plain English.</p>
+        </div>
+
+        <div class="checks-grid">
+          <article class="card card-hover check-card reveal">
+            <div class="check-card-top">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+              </span>
+              <span class="check-num">01</span>
+            </div>
+            <h3>Buying Intent</h3>
+            <p class="check-question">Do viewers ask where to buy?</p>
+            <p class="check-yousee"><strong>You see:</strong> High, Medium or Low.</p>
+          </article>
+
+          <article class="card card-hover check-card reveal">
+            <div class="check-card-top">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="9.5" cy="12" r="5.5"/><circle cx="14.5" cy="12" r="5.5"/></svg>
+              </span>
+              <span class="check-num">02</span>
+            </div>
+            <h3>Audience Match</h3>
+            <p class="check-question">Do viewers look like your buyers?</p>
+            <p class="check-yousee"><strong>You see:</strong> a score out of 10.</p>
+          </article>
+
+          <article class="card card-hover check-card reveal">
+            <div class="check-card-top">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.8"/></svg>
+              </span>
+              <span class="check-num">03</span>
+            </div>
+            <h3>Reach</h3>
+            <p class="check-question">How many people watch?</p>
+            <p class="check-yousee"><strong>You see:</strong> average views per post or video.</p>
+          </article>
+
+          <article class="card card-hover check-card reveal">
+            <div class="check-card-top">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.7a8.5 8.5 0 1 1 16.1-3.8z"/></svg>
+              </span>
+              <span class="check-num">04</span>
+            </div>
+            <h3>Engagement</h3>
+            <p class="check-question">How many people respond?</p>
+            <p class="check-yousee"><strong>You see:</strong> likes and comments for every 1,000 views.</p>
+          </article>
+
+          <article class="card card-hover check-card reveal">
+            <div class="check-card-top">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.8-3 8.8-7 10-4-1.2-7-5.2-7-10V6l7-3z"/><polyline points="9 12 11 14 15.5 9.5"/></svg>
+              </span>
+              <span class="check-num">05</span>
+            </div>
+            <h3>Audience Authenticity</h3>
+            <p class="check-question">Are the comments from real, different people?</p>
+            <p class="check-yousee"><strong>You see:</strong> Pass or Fail.</p>
+          </article>
+
+          <article class="card card-hover check-card reveal">
+            <div class="check-card-top">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5L7 21l5-2.5L17 21l-1.5-7.5"/></svg>
+              </span>
+              <span class="check-num">06</span>
+            </div>
+            <h3>Sponsor Experience</h3>
+            <p class="check-question">Has the creator done paid deals before?</p>
+            <p class="check-yousee"><strong>You see:</strong> Yes or No, and how many.</p>
+          </article>
+
+          <article class="card card-hover check-card reveal">
+            <div class="check-card-top">
+              <span class="icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><polyline points="4 17 10 11 14 15 20 7"/><polyline points="15 7 20 7 20 12"/></svg>
+              </span>
+              <span class="check-num">07</span>
+            </div>
+            <h3>Potential ROI</h3>
+            <p class="check-question">What sales could this bring for what you spend?</p>
+            <p class="check-yousee"><strong>You see:</strong> an estimated return, with assumptions you can change.</p>
+          </article>
+
+          <div class="check-cta-wrap reveal">
+            <div class="check-cta-card">
+              <h3>See all seven on a free sample sheet.</h3>
+              <a href="#contact" class="btn btn-primary btn-sm">Get a free sample</a>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- SECTION 3: TRUST STRIP -->
-      <div class="trust-strip" aria-label="Key guarantees">
-        <div class="container">
-          <ul class="trust-list">
-            <li class="trust-item"><span class="trust-dot">✓</span> Real public posts, not purchased lists</li>
-            <li class="trust-item"><span class="trust-dot">✓</span> Proof link on every lead</li>
-            <li class="trust-item"><span class="trust-dot">✓</span> One realtor per market</li>
-            <li class="trust-item"><span class="trust-dot">✓</span> Replacement guarantee</li>
-            <li class="trust-item"><span class="trust-dot">✓</span> No commission share</li>
+    <!-- 5.7 Sample sheet -->
+    <section id="sample" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Before you spend</p>
+          <h2>Your shortlist sheet, ranked and priced</h2>
+          <p class="intro">You get one clear sheet. Creators are ranked, each with a suggested bid, an authenticity check and potential sales. Then you pick who we contact.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card card-hover pointer-card reveal">
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <div class="pointer-body">
+              <h3>Rank.</h3>
+              <p>Creators are listed from best fit to least fit for your brand.</p>
+            </div>
+          </article>
+
+          <article class="card card-hover pointer-card reveal">
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <div class="pointer-body">
+              <h3>Creator and platform.</h3>
+              <p>Who they are and where they publish: YouTube, Instagram or TikTok.</p>
+            </div>
+          </article>
+
+          <article class="card card-hover pointer-card reveal">
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <div class="pointer-body">
+              <h3>Buying intent and audience match.</h3>
+              <p>Whether viewers ask where to buy, and whether they look like your buyers.</p>
+            </div>
+          </article>
+
+          <article class="card card-hover pointer-card reveal">
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <div class="pointer-body">
+              <h3>Authenticity.</h3>
+              <p>A Pass or Fail on whether the audience is real. Creators who fail are removed from your shortlist.</p>
+            </div>
+          </article>
+
+          <article class="card card-hover pointer-card reveal">
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <div class="pointer-body">
+              <h3>Suggested bid.</h3>
+              <p>The best bid for each creator, based on their audience and reach.</p>
+            </div>
+          </article>
+
+          <article class="card card-hover pointer-card reveal">
+            <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+            <div class="pointer-body">
+              <h3>Potential sales and return.</h3>
+              <p>What the creator could bring for what you spend, with assumptions you can change.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="sheet-footer reveal">
+          <p class="small-print">Potential sales and return are estimates.</p>
+          <a href="#contact" class="btn btn-primary">Get a sample for your product</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.8 How it works -->
+    <section id="how" class="section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">How it works</p>
+          <h2>Four steps. You stay in control.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-item reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>You share your product, budget and goal.</h3>
+            <p>A link to your product, a rough budget, and what you want: orders, sign-ups or reach.</p>
+          </article>
+
+          <article class="step-item reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>We send your shortlist sheet.</h3>
+            <p>Ranked creators, with suggested bids and potential sales.</p>
+          </article>
+
+          <article class="step-item reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>We contact the creators you pick.</h3>
+            <p>We email them and handle the replies.</p>
+          </article>
+
+          <article class="step-item reveal">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>We close deals that fit your budget.</h3>
+            <p>Free product, commission, a flat fee, or a mix.</p>
+            <div class="deal-chips">
+              <span class="chip">Free product</span>
+              <span class="chip">Commission</span>
+              <span class="chip">Flat fee</span>
+              <span class="chip">A mix</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="callout-card reveal">
+          <h3>Start small, then scale.</h3>
+          <p>We find the creators that give you the best reach for your budget, then put more into the ones that bring orders.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.9 Founder -->
+    <section id="about" class="section-alt">
+      <div class="container founder-grid">
+        <div class="founder-photo-wrap reveal">
+          <div class="founder-photo-frame" aria-hidden="true"></div>
+          <div class="founder-photo-box">
+            <img id="founder-photo" src="data:image/jpeg;base64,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gj2PsI9bh0vrzn0J/ZGLoC05XBNSdB71eCmYaiVfD0Y7qkbh/SMvV7wbwFz7xCzaL5po/UB/czv6pxMv6q5hvRkf7in0YP8AsBYzr9D8RDXAh4+8q31OeNA9EoOoPYVewexkh3SeuR9A6EW9X2iPWJ99rfROSKqvsPqlQKKPe8tx+gn/AJR/Xh85wB5r/k1S+yT9ZH1j+T9A/qbn/NPvxrHPB9JTgJqbTzdDrKMqk0j7J1YTxn/snmv8kww+OWWoh+AOWB8Su6zOzyS6R3Jx0GKnz9tp0G5x06SvZOrqbQ+2WMAZl7yIql4SeX4HbAvE7phavEcy+j6dOJU4jmaziazkjqbYGP4CX78xKVJFwK8/BxVY0zHo+o+s5SvOSD2Z4ehqOI+yE46aTzK6OJuEWQ8tTlJ4mFqPqilaq+fhiK0j4nafwuf9hPwBTeOAvUpKjro5hk6azRNdY0L9CF/onZeFbRefim1D0ZpYAuf0J4X0dMdkfRF+X0Iv/tNmPV/+e//aAAwDAQACAAMAAAAQ8888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888ww884w0888888888888888888888880Mc88kww8osc08888888888888888880c8404CM4tN/I08Q0888888888888884c8884wIvAipcQTU808Y8888888888888c0848AtVXQAJxUFIUcU4U88888888884skM88sQNdH4nFWOWk888M88888888884c484880ID9fkrTETsQ880808Y8888888cgc8E8M8gjckvoav2jk8Eckcocc88888o808888w8cSsptkJ7QB08o8w888888884Icw880888jgyubfuQyxA8848c4E8Y888s88Y0sw848ZxxqJ7/AAnvOfMFONOILLPPPBPPPPPPPHPLKgLNjBDvRKfPPHPPOPMFPOPLPPPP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" alt="Portrait of Akram Patel, founder of MerakiMe Solutions" width="520" height="650">
+            <div class="founder-fallback" id="founder-fallback" aria-hidden="true">AP</div>
+          </div>
+        </div>
+
+        <div class="founder-copy reveal">
+          <p class="eyebrow">Meet the founder</p>
+          <h2>Hi, I’m Akram Patel.</h2>
+          <p>I started MerakiMe to help brands find the right creators and bid the right amount for each one.</p>
+          <p>Before this, I closed deals over email for a B2B tech YouTuber at the Vlad Kachur Show, and sold market intelligence and platform subscriptions to founders, VC and PE firms at Tracxn. Across both roles, I maintained monthly recurring revenue of $35k to $40k. Earlier, I worked in operations at Amazon.</p>
+          <p>Today I do the work myself. I build your sheet, email the creators and negotiate the deals.</p>
+          <p class="accent-line founder-quote">Meraki me: find creators who are doing something with creativity, soul and love.</p>
+          <a class="founder-link" href="https://www.linkedin.com/in/patelakram/" target="_blank" rel="noopener">Connect on LinkedIn →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.10 Who it is for -->
+    <section class="section-light">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Who we help</p>
+          <h2>Built for brands that sell products online</h2>
+          <p class="intro">If people can buy it online and a creator can show it working, we can look for the right voices.</p>
+        </div>
+
+        <div class="chip-list reveal">
+          <span class="chip">Fitness and sports</span>
+          <span class="chip">Tech and gadgets</span>
+          <span class="chip">AI and software tools</span>
+          <span class="chip">Beauty and personal care</span>
+          <span class="chip">Fashion and apparel</span>
+          <span class="chip">Home and kitchen</span>
+          <span class="chip">Health and wellness</span>
+          <span class="chip">Food and drink</span>
+          <span class="chip">Courses and education</span>
+          <span class="chip">Family and parenting</span>
+        </div>
+
+        <div class="fit-box reveal">
+          <h3>A good fit if</h3>
+          <ul class="fit-list">
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>You sell products online, on your own site or a marketplace.</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>You want to see potential sales and return before you commit.</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>You are happy to start small and grow what works.</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>You have a goal in mind: orders, sign-ups or reach.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.11 FAQ -->
+    <section id="faq" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Straight answers</p>
+          <h2>Questions brands ask first</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>
+              <span>What does it cost?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>The sample shortlist is free. For campaigns, we quote after a short chat about your product, budget and goal. Creator fees and our fee are always shown as separate lines.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>Which platforms do you cover?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>YouTube, Instagram and TikTok.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>Do you guarantee sales?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>No. The potential sales and return in our sheets are estimates, and the assumptions behind them are shown so you can change them.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>What do I need to get started?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>A link to your product, a rough budget and your goal. That is enough for a first shortlist.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>Who talks to the creators?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>We do. You choose from the shortlist, then we email the creators, handle the replies and close the deals.</p>
+            </div>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>
+              <span>Do you give legal or financial advice?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>No. Your own team should review contracts and any claims made about your product.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.12 Form -->
+    <section id="contact" class="section-light">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Free sample</p>
+          <h2>Get a free sample shortlist for your product</h2>
+          <p class="intro" style="margin-top: 16px; color: var(--text-secondary);">Tell us what you sell. We will send a ranked shortlist sheet with suggested bids, authenticity checks and potential sales.</p>
+
+          <ul class="contact-points">
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>A ranked list of creators from YouTube, Instagram and TikTok</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>A suggested bid and an authenticity check for each</span>
+            </li>
+            <li>
+              <span class="check-mini" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3.5 8.5 6.5 11.5 12.5 4.5"/></svg></span>
+              <span>Potential sales and return on your spend, with assumptions you can change</span>
+            </li>
+          </ul>
+
+          <p class="contact-support">Prefer email? Write to <a href="mailto:partnerships@merakime.com">partnerships@merakime.com</a></p>
+        </div>
+
+        <div class="form-border-wrap reveal">
+          <div class="form-card" id="form-container">
+            <form id="lead-form" action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="e6f43847-5868-4841-9e1f-3bd1f8b76cbd">
+              <input type="hidden" name="subject" value="New brand enquiry from the MerakiMe landing page">
+              <input type="hidden" name="from_name" value="MerakiMe Landing Page">
+              <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+              <label for="name">Your name</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+              <label for="email">Work email</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+              <label for="message">Tell us about your product</label>
+              <textarea id="message" name="message" rows="5" required placeholder="What do you sell, roughly what is your budget, and what do you want creators to do for you? (orders, sign-ups, reach)"></textarea>
+              <button type="submit" class="btn btn-primary btn-full">Send my request</button>
+              <p class="small-print form-privacy">We only use your details to reply to this request.</p>
+              <p id="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5.13 Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand footer-brand" aria-label="MerakiMe Solutions home">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M8 56V10L32 38L56 10V56" stroke="#FFFDF5" stroke-width="8" stroke-linejoin="round"/>
+              <path d="M16.5 56V33L32 51.1L47.5 33V56" stroke="#FBBF30" stroke-width="3" stroke-linejoin="round"/>
+            </svg>
+            <span class="brand-wordmark">MerakiMe</span>
+          </a>
+          <p class="footer-tagline">MerakiMe Solutions · Creator Partnerships Agency</p>
+          <p class="footer-desc">A creator partnerships agency for brands that sell products online.</p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Navigation</p>
+          <ul class="footer-links">
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#checks">The 7 checks</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Get a free sample</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Contact</p>
+          <ul class="footer-links">
+            <li><a href="mailto:partnerships@merakime.com">partnerships@merakime.com</a></li>
+            <li><a href="https://www.linkedin.com/company/merakimesolutions" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li class="footer-address"><address>MerakiMe Solutions<br>235 Binnamangala, 13th Cross Road, Indiranagar, Bangalore - 560038</address></li>
           </ul>
         </div>
       </div>
 
-      <!-- SECTION 4: THE PROBLEM -->
-      <section class="problem-section">
-        <div class="container">
-          <div class="problem-inner">
-            <h2>Most lead sources are a gamble</h2>
-            <p class="problem-copy">
-              Portal leads are often sold to several agents at once. Bought lists go stale. And searching social media yourself takes hours you would rather spend with clients.
-            </p>
-            <p class="accent-quote problem-closing">
-              There is a better source: people who said it themselves, in public.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 5: HOW IT WORKS -->
-      <section id="how-it-works">
-        <div class="container">
-          <h2>How it works</h2>
-          <div class="steps-grid">
-            <article class="step-card">
-              <div class="step-number">1</div>
-              <h3>Tell us your market.</h3>
-              <p>Share your towns or ZIP codes, whether you want buyers, sellers or both, and what to filter out (renters, investors, price ranges, anything else).</p>
-            </article>
-            <article class="step-card">
-              <div class="step-number">2</div>
-              <h3>We listen for public signals.</h3>
-              <p>Our social listening tool tracks public posts and comments across the platforms below, including groups, relocation threads and move announcements.</p>
-            </article>
-            <article class="step-card">
-              <div class="step-number">3</div>
-              <h3>Get your leads every month.</h3>
-              <p>Each lead arrives with the link to their post, their profile and a tailored opener. You see exactly what they said before you reach out.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 6: WHAT A LEAD LOOKS LIKE (id="sample-lead" for deep linking) -->
-      <section class="sample-section" id="sample-lead">
-        <div class="container">
-          <h2>See exactly what they said</h2>
-
-          <div class="lead-card">
-            <div class="lead-card-header">
-              <span class="lead-card-title">Sample Lead Record</span>
-              <span class="lead-pill">Illustrative Example</span>
-            </div>
-            <table class="lead-table">
-              <tbody>
-                <tr>
-                  <th>Signal</th>
-                  <td>Relocating to your area</td>
-                </tr>
-                <tr>
-                  <th>Platform</th>
-                  <td>Facebook Group</td>
-                </tr>
-                <tr>
-                  <th>Posted</th>
-                  <td>[date] at [time]</td>
-                </tr>
-                <tr>
-                  <th>What they said</th>
-                  <td>Family moving for a job, looking at [town], asking for agent recommendations</td>
-                </tr>
-                <tr>
-                  <th>Post link</th>
-                  <td><a href="#sample-form" class="lead-link-chip">View post &rarr;</a></td>
-                </tr>
-                <tr>
-                  <th>Profile link</th>
-                  <td><a href="#sample-form" class="lead-link-chip">View profile &rarr;</a></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <p class="caption sample-caption">
-            Every lead includes the post link, so you can check it yourself before you reach out.
-          </p>
-        </div>
-      </section>
-
-      <!-- SECTION 7: WHERE WE LISTEN -->
-      <section id="platforms">
-        <div class="container">
-          <h2>Where we find them</h2>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Platform</th>
-                  <th>What we track</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td class="platform-name">Facebook Groups</td>
-                  <td>Buyers and sellers posting in local and relocation groups</td>
-                </tr>
-                <tr>
-                  <td class="platform-name">X (formerly Twitter)</td>
-                  <td>Public posts from people announcing a move or asking for local advice</td>
-                </tr>
-                <tr>
-                  <td class="platform-name">LinkedIn</td>
-                  <td>Job-related relocations and move announcements</td>
-                </tr>
-                <tr>
-                  <td class="platform-name">Instagram</td>
-                  <td>Reels and comments from people planning a move</td>
-                </tr>
-                <tr>
-                  <td class="platform-name">Threads</td>
-                  <td>Conversations about moving to and living in your area</td>
-                </tr>
-                <tr>
-                  <td class="platform-name">Reddit</td>
-                  <td>Threads where people ask about relocating</td>
-                </tr>
-                <tr>
-                  <td class="platform-name">TikTok</td>
-                  <td>Comments on relocation videos from people planning to move</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 8: WHO WE FIND -->
-      <section>
-        <div class="container">
-          <h2>Built around your market and your deals</h2>
-          <div class="cards-3">
-            <article class="audience-card">
-              <h3>Movers</h3>
-              <p>People relocating to your area, including job relocations and moves out of feeder cities.</p>
-            </article>
-            <article class="audience-card">
-              <h3>Sellers</h3>
-              <p>Homeowners talking about downsizing, outgrowing or leaving their home.</p>
-            </article>
-            <article class="audience-card">
-              <h3>Community owners</h3>
-              <p>Group admins and creators who have access to movers or sellers.</p>
-            </article>
-          </div>
-          <p class="who-footnote">
-            Sales or rentals, homes, apartments, land and plots, commercial. Tell us what you work on and we tune the leads to it: buy or rent, specific towns or ZIP codes, property types.
-          </p>
-        </div>
-      </section>
-
-      <!-- SECTION 9: WHY MERAKIME -->
-      <section class="why-section">
-        <div class="container">
-          <h2>Why realtors work with us</h2>
-          <div class="why-grid">
-            <article class="why-card">
-              <h3>Exclusive to you.</h3>
-              <p>We work with one realtor per market. No lead is ever shared with another agent.</p>
-            </article>
-            <article class="why-card">
-              <h3>Replacement guarantee.</h3>
-              <p>If a lead turns out to be a no fit (a renter, already bought, or the wrong area), we replace it.</p>
-            </article>
-            <article class="why-card">
-              <h3>Flat fee per lead.</h3>
-              <p>No share of your commission and no ad spend. Your commission stays 100% yours.</p>
-            </article>
-            <article class="why-card">
-              <h3>Month-to-month.</h3>
-              <p>Billed monthly in advance, with no long-term contract.</p>
-            </article>
-            <article class="why-card">
-              <h3>In it for the long run.</h3>
-              <p>We want to be a name realtors trust, not a quick-money vendor.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 10: MONTHLY PACKAGES -->
-      <section id="packages">
-        <div class="container">
-          <h2>Simple monthly packages</h2>
-          <div class="table-wrap">
-            <table class="data-table packages-table">
-              <colgroup>
-                <col class="col-feature" />
-                <col class="col-tier" />
-                <col class="col-tier" />
-                <col class="col-tier" />
-              </colgroup>
-              <thead>
-                <tr>
-                  <th>Package details</th>
-                  <th>Starter</th>
-                  <th>Growth</th>
-                  <th>Scale</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Leads per month</td>
-                  <td class="packages-lead-count">60</td>
-                  <td class="packages-lead-count">120</td>
-                  <td class="packages-lead-count">200</td>
-                </tr>
-                <tr>
-                  <td>Delivery</td>
-                  <td>Monthly report, on the date you choose</td>
-                  <td>Monthly report, on the date you choose</td>
-                  <td>Monthly report, on the date you choose</td>
-                </tr>
-                <tr>
-                  <td>Exclusivity and replacement guarantee</td>
-                  <td>Included</td>
-                  <td>Included</td>
-                  <td>Included</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="packages-note">
-            Pricing is set by your market size and home values. Your quote comes with your free sample.
-          </p>
-        </div>
-      </section>
-
-      <!-- SECTION 11: FAQ -->
-      <section class="faq-section" id="faq">
-        <div class="container">
-          <h2>Frequently asked questions</h2>
-          <div class="faq-list">
-            <details class="faq-item">
-              <summary>Where do the leads come from?</summary>
-              <div class="faq-answer">Public posts and comments on social media. Every lead includes the link to the post and the person's profile, so you can see what they said.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Are these purchased lists or form fills?</summary>
-              <div class="faq-answer">No. Each lead is a real person with a public post or comment behind it.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Will you sell the same lead to other agents?</summary>
-              <div class="faq-answer">No. We work with one realtor per market.</div>
-            </details>
-            <details class="faq-item">
-              <summary>What if a lead is not a fit?</summary>
-              <div class="faq-answer">If a lead is a renter, has already bought, or is in the wrong area, we replace it.</div>
-            </details>
-            <details class="faq-item">
-              <summary>How often do I get leads?</summary>
-              <div class="faq-answer">Monthly. You choose the delivery date, and each report covers public activity from the previous month.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Do you take a share of my commission?</summary>
-              <div class="faq-answer">No. You pay a flat monthly fee for a set number of leads. There is no commission share and no ad spend.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Can I tune the leads to my business?</summary>
-              <div class="faq-answer">Yes. Buyers, sellers or both, buy or rent, specific towns or ZIP codes, property types, and what to filter out.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Do you contact the leads for me?</summary>
-              <div class="faq-answer">No. You reach out. Each lead comes with a tailored opener based on what they posted.</div>
-            </details>
-            <details class="faq-item">
-              <summary>Is there a contract?</summary>
-              <div class="faq-answer">No. Packages are billed monthly in advance and you can stop any month.</div>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION 12: FORM (Web3Forms Integration) -->
-      <section class="form-section" id="sample-form">
-        <div class="container">
-          <div class="form-shell">
-            <h2>Get free sample leads for your market</h2>
-            <p class="form-subhead">
-              Tell us where you work. We will send a sample list built around your market, with no strings attached.
-            </p>
-
-            <form id="merakimeForm" action="https://api.web3forms.com/submit" method="POST">
-              <input type="hidden" name="access_key" value="521f1b3d-79af-4ac5-9653-50bbf58bf3a7" />
-              <input type="hidden" name="subject" value="New Merakime Free Sample Lead Request" />
-              <input type="hidden" name="from_name" value="Merakime Landing Page" />
-              <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
-
-              <div class="form-grid">
-                <div class="form-group">
-                  <label class="form-label" for="name">Full name <span class="required-star">*</span></label>
-                  <input class="form-input" type="text" id="name" name="name" placeholder="Jane Doe" required />
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="email">Work email <span class="required-star">*</span></label>
-                  <input class="form-input" type="email" id="email" name="email" placeholder="jane@brokerage.com" required />
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="phone">Phone <span class="optional-tag">(optional)</span></label>
-                  <input class="form-input" type="tel" id="phone" name="phone" placeholder="(555) 123-4567" />
-                </div>
-
-                <div class="form-group">
-                  <label class="form-label" for="brokerage">Brokerage <span class="optional-tag">(optional)</span></label>
-                  <input class="form-input" type="text" id="brokerage" name="brokerage" placeholder="Compass, Keller Williams, Independent..." />
-                </div>
-
-                <div class="form-group full-width">
-                  <label class="form-label" for="market">Your market: city, county or ZIP codes <span class="required-star">*</span></label>
-                  <input class="form-input" type="text" id="market" name="market" placeholder="e.g., New York, NY or 10001, 10011" required />
-                </div>
-
-                <div class="form-group full-width">
-                  <span class="form-label">What do you mainly work on?</span>
-                  <div class="checkbox-grid">
-                    <label class="checkbox-pill"><input type="checkbox" name="focus[]" value="Buyers" /> Buyers</label>
-                    <label class="checkbox-pill"><input type="checkbox" name="focus[]" value="Sellers" /> Sellers</label>
-                    <label class="checkbox-pill"><input type="checkbox" name="focus[]" value="Rentals" /> Rentals</label>
-                    <label class="checkbox-pill"><input type="checkbox" name="focus[]" value="Land and plots" /> Land and plots</label>
-                    <label class="checkbox-pill"><input type="checkbox" name="focus[]" value="Commercial" /> Commercial</label>
-                  </div>
-                </div>
-              </div>
-
-              <div class="form-submit-wrap">
-                <button type="submit" id="submitBtn" class="btn-cta">Send my free sample</button>
-                <p class="caption form-microcopy">
-                  We reply within one business day. We only use your details to follow up about your sample.
-                </p>
-              </div>
-
-              <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
-            </form>
-          </div>
-        </div>
-      </section>
-
-    </main>
-
-    <!-- SECTION 13: FOOTER -->
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-top">
-          <div class="footer-brand">Merakime Solutions</div>
-          <div class="footer-links">
-            <a href="mailto:kiera@merakime.com">kiera@merakime.com</a>
-            <span>|</span>
-            <a href="#privacy">Privacy Policy</a>
-            <span>|</span>
-            <a href="#terms">Terms</a>
-          </div>
-        </div>
-        <p class="footer-smallprint">
-          Merakime Solutions is not affiliated with or endorsed by Facebook, Instagram, X, LinkedIn, Reddit, TikTok, Zillow or any other platform named on this page. We use only publicly available posts and comments. Results depend on your follow-up and are not guaranteed.
-        </p>
+      <div class="footer-bottom">
+        <p class="small-print">Potential sales and return figures in our sheets are estimates.</p>
+        <p class="small-print">© 2026 MerakiMe Solutions.</p>
       </div>
-    </footer>
+    </div>
+  </footer>
 
-  </div><!-- /#landingView -->
-
-
-  <!-- ========================================================================
-       UNSUBSCRIBE VIEW (Shown ONLY when URL path is /unsubscribe)
-       ======================================================================== -->
-  <div id="unsubscribeView" class="unsub-view is-hidden">
-
-    <!-- 1. Gradient Brand Bar -->
-    <div class="brand-bar" aria-hidden="true"></div>
-
-    <!-- 2. Logo-Only Header (non-sticky, not a link) -->
-    <header class="unsub-header">
-      <div class="container unsub-header-inner">
-        <div class="logo-stack" aria-label="MerakiMe">
-          <span class="logo-wordmark">Meraki<span>Me</span></span>
-          <svg width="42" height="18" viewBox="0 0 84 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <defs>
-              <linearGradient id="merakimeGradUnsub" x1="0" y1="36" x2="84" y2="0" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#1340DF" />
-                <stop offset="50%" stop-color="#651DC2" />
-                <stop offset="100%" stop-color="#FBBF30" />
-              </linearGradient>
-            </defs>
-            <path d="M8 29V9L25 22L42 9L59 22L76 9V29" stroke="url(#merakimeGradUnsub)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
-            <circle cx="42" cy="28" r="3.5" fill="#FBBF30" />
-          </svg>
-        </div>
-      </div>
-    </header>
-
-    <!-- 3. Main Centered Card -->
-    <main class="unsub-main">
-      <div class="unsub-card">
-
-        <!-- STATE A: Simple Unsubscribe Form (Editable Email + Optional Pre-fill) -->
-        <div id="unsubStateForm">
-          <h1>Stop getting emails from MerakiMe</h1>
-          <p class="unsub-subhead">
-            Enter or confirm your email below and we'll take you off our list. The question after the email is optional.
-          </p>
-
-          <form id="unsubForm" novalidate>
-            <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
-
-            <!-- Editable Email Field (Auto-fills if ?email= is in the link) -->
-            <div class="form-group">
-              <label class="form-label" for="unsubEmail">Your email address <span class="required-star">*</span></label>
-              <input
-                class="form-input"
-                type="email"
-                id="unsubEmail"
-                name="email"
-                placeholder="you@brokerage.com"
-                autocomplete="email"
-                required
-              />
-              <p class="caption" id="unsubEmailNote">Enter the email address where you received our message.</p>
-            </div>
-
-            <!-- Optional Reason Fieldset -->
-            <fieldset class="reason-fieldset">
-              <legend>Mind telling us why? <span class="optional-tag">(optional)</span></legend>
-              <p class="caption reason-helper">
-                This helps us send realtors fewer emails that miss the mark. You can skip it and just unsubscribe.
-              </p>
-
-              <div class="radio-stack" id="reasonRadioStack">
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R1" />
-                  <span>I'm already tracking social media leads manually</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R2" />
-                  <span>Social media leads aren't relevant to my business</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R3" />
-                  <span>I already have enough leads (referrals, past clients, my sphere)</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R4" />
-                  <span>I've had bad experiences with lead providers</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R5" />
-                  <span>I already work with a lead provider, or my brokerage supplies leads</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R6" />
-                  <span>I'm not looking to spend on lead generation right now</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R7" />
-                  <span>I'm not a realtor, or I'm no longer in real estate</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R8" />
-                  <span>I didn't ask for these emails</span>
-                </label>
-                <label class="radio-pill">
-                  <input type="radio" name="reason" value="R9" />
-                  <span>Other (please tell us)</span>
-                </label>
-              </div>
-
-              <!-- R9 Textarea (hidden unless R9 selected) -->
-              <div id="reasonOtherWrap" class="other-wrap is-hidden">
-                <label class="form-label" for="reasonOther">Tell us more</label>
-                <textarea
-                  class="form-input"
-                  id="reasonOther"
-                  name="reason_other"
-                  rows="3"
-                  maxlength="500"
-                ></textarea>
-              </div>
-            </fieldset>
-
-            <!-- Error message above button -->
-            <div id="unsubError" class="form-status error unsub-error-box is-hidden" role="alert" aria-live="assertive"></div>
-
-            <button type="submit" id="unsubSubmitBtn" class="btn-cta unsub-submit-btn">Unsubscribe me</button>
-            <p class="caption form-microcopy" id="unsubPromiseCopy"></p>
-          </form>
-        </div>
-
-        <!-- STATE B: Confirmation + Optional Second-Shot Panel -->
-        <div id="unsubStateConfirm" class="is-hidden" aria-live="polite">
-          <h1 id="confirmHeading" tabindex="-1">Got it. We'll take you off our list.</h1>
-          <p id="confirmBody" class="confirm-body"></p>
-          <p id="confirmSorry" class="confirm-extra is-hidden">Sorry for the interruption.</p>
-          <p id="confirmThanks" class="confirm-extra is-hidden">Thanks for letting us know.</p>
-
-          <!-- Second-shot panel (R1 to R6 only) -->
-          <div id="secondShotWrap" class="is-hidden">
-            <hr class="confirm-divider" />
-            <div class="second-shot-panel" id="secondShotPanel">
-              <h2 class="second-shot-heading">One thing, in case it helps</h2>
-              <p id="secondShotMessage" class="second-shot-message"></p>
-              <div id="secondShotActionWrap"></div>
-              <div id="secondShotError" class="form-status error second-shot-error is-hidden" role="alert"></div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </main>
-
-    <!-- 4. Slim Footer -->
-    <footer class="unsub-footer">
-      <div class="container unsub-footer-inner">
-        <div class="footer-brand">Merakime Solutions</div>
-        <div class="footer-links">
-          <a href="mailto:kiera@merakime.com">kiera@merakime.com</a>
-          <span>|</span>
-          <a href="https://merakime.com/#privacy">Privacy Policy</a>
-        </div>
-      </div>
-    </footer>
-
-  </div><!-- /#unsubscribeView -->
-
-
-  <!-- ========================================================================
-       JAVASCRIPT: Landing Page Form + Unsubscribe Route & Logic
-       ======================================================================== -->
   <script>
-    /* ------------------------------------------------------------------------
-       SHARED CONSTANTS (Adjust here as needed)
-       ------------------------------------------------------------------------ */
-    const ACCESS_KEY = "088fbeea-2fef-46e6-9c66-d742cd16213f"; // MerakiMe-unsubscribe Web3Forms key
-    const UNSUBSCRIBE_PROMISE_DAYS = 2;                       // Must never exceed 10 business days
-    const SAMPLE_TURNAROUND_DAYS = 2;                         // Business days to deliver free sample
-    const HOME_URL = "https://merakime.com/";
-    const SUPPORT_EMAIL = "kiera@merakime.com";
+    (function () {
+      'use strict';
 
-    /* ------------------------------------------------------------------------
-       ROUTE DETECTION: Switch to Unsubscribe View on /unsubscribe
-       ------------------------------------------------------------------------ */
-    const cleanPath = window.location.pathname.replace(/\/+$/, "").toLowerCase();
-    const isUnsubscribeRoute = cleanPath === "/unsubscribe" || cleanPath === "/unsubscribe.html";
-
-    if (isUnsubscribeRoute) {
-      initUnsubscribePage();
-    } else {
-      initLandingPageForm();
-    }
-
-    /* ------------------------------------------------------------------------
-       A. LANDING PAGE FORM HANDLER
-       ------------------------------------------------------------------------ */
-    function initLandingPageForm() {
-      const form = document.getElementById("merakimeForm");
-      const submitBtn = document.getElementById("submitBtn");
-      const formStatus = document.getElementById("formStatus");
-      if (!form) return;
-
-      form.addEventListener("submit", async function (event) {
-        event.preventDefault();
-
-        submitBtn.disabled = true;
-        submitBtn.textContent = "Sending...";
-        formStatus.className = "form-status";
-        formStatus.textContent = "";
-
-        const formData = new FormData(form);
-        const fullName = (formData.get("name") || "").trim();
-        const firstName = fullName.split(" ")[0] || "there";
-
-        try {
-          const response = await fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            body: formData
-          });
-          const result = await response.json();
-
-          if (response.ok && result.success) {
-            formStatus.className = "form-status success";
-            formStatus.textContent = `Thanks, ${firstName}. We are building your sample now and will email it to you within ${SAMPLE_TURNAROUND_DAYS} business days.`;
-            form.reset();
-          } else {
-            throw new Error(result.message || "Something went wrong.");
-          }
-        } catch (error) {
-          formStatus.className = "form-status error";
-          formStatus.textContent = "Oops — something went wrong sending your request. Please try again or email us directly.";
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.textContent = "Send my free sample";
-        }
-      });
-    }
-
-    /* ------------------------------------------------------------------------
-       B. UNSUBSCRIBE PAGE CONTROLLER
-       ------------------------------------------------------------------------ */
-    function initUnsubscribePage() {
-      // 1. Add noindex, nofollow meta tag & update browser title
-      const robotsMeta = document.createElement("meta");
-      robotsMeta.name = "robots";
-      robotsMeta.content = "noindex, nofollow";
-      document.head.appendChild(robotsMeta);
-      document.title = "Unsubscribe | Merakime Solutions";
-
-      // 2. Swap views
-      document.getElementById("landingView").classList.add("is-hidden");
-      document.getElementById("unsubscribeView").classList.remove("is-hidden");
-
-      // 3. Read optional URL parameters (auto-fills email if present, stays editable either way)
-      const params = new URLSearchParams(window.location.search);
-      const urlEmail = (params.get("email") || "").trim().replace(/ /g, "+");
-      const firstName = (params.get("name") || "").trim();
-      const market = (params.get("market") || "").trim();
-      const campaign = (params.get("campaign") || "").trim();
-
-      const emailInput = document.getElementById("unsubEmail");
-      const emailNote = document.getElementById("unsubEmailNote");
-      const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-      if (emailPattern.test(urlEmail)) {
-        emailInput.value = urlEmail;
-        emailNote.textContent = "Pre-filled from your email link. You can edit it if needed.";
-      }
-
-      document.getElementById("unsubPromiseCopy").textContent =
-        `We'll take you off our list within ${UNSUBSCRIBE_PROMISE_DAYS} business days.`;
-
-      const REASON_LABELS = {
-        R1: "I'm already tracking social media leads manually",
-        R2: "Social media leads aren't relevant to my business",
-        R3: "I already have enough leads (referrals, past clients, my sphere)",
-        R4: "I've had bad experiences with lead providers",
-        R5: "I already work with a lead provider, or my brokerage supplies leads",
-        R6: "I'm not looking to spend on lead generation right now",
-        R7: "I'm not a realtor, or I'm no longer in real estate",
-        R8: "I didn't ask for these emails",
-        R9: "Other (please tell us)"
-      };
-
-      const radioInputs = document.querySelectorAll('input[name="reason"]');
-      const otherWrap = document.getElementById("reasonOtherWrap");
-      const otherTextarea = document.getElementById("reasonOther");
-
-      // Handle radio selection styling + R9 textarea visibility
-      radioInputs.forEach(function (radio) {
-        radio.addEventListener("change", function () {
-          document.querySelectorAll(".radio-pill").forEach(function (pill) {
-            pill.classList.remove("is-selected");
-          });
-          if (radio.checked) {
-            radio.closest(".radio-pill").classList.add("is-selected");
-          }
-
-          if (radio.value === "R9" && radio.checked) {
-            otherWrap.classList.remove("is-hidden");
-            otherTextarea.focus();
-          } else {
-            otherWrap.classList.add("is-hidden");
-            otherTextarea.value = "";
-          }
-        });
-      });
-
-      // Handle Unsubscribe Submit
-      const stateForm = document.getElementById("unsubStateForm");
-      const stateConfirm = document.getElementById("unsubStateConfirm");
-      const unsubForm = document.getElementById("unsubForm");
-      const unsubSubmitBtn = document.getElementById("unsubSubmitBtn");
-      const unsubError = document.getElementById("unsubError");
-
-      unsubForm.addEventListener("submit", async function (event) {
-        event.preventDefault();
-
-        const submittedEmail = emailInput.value.trim();
-
-        // Validate email before sending
-        if (!emailPattern.test(submittedEmail)) {
-          unsubError.textContent = "Please enter a valid email address so we know which address to remove.";
-          unsubError.classList.remove("is-hidden");
-          emailInput.focus();
-          return;
-        }
-
-        unsubSubmitBtn.disabled = true;
-        unsubSubmitBtn.textContent = "Sending...";
-        unsubError.classList.add("is-hidden");
-        unsubError.textContent = "";
-
-        const chosenRadio = unsubForm.querySelector('input[name="reason"]:checked');
-        const reasonCode = chosenRadio ? chosenRadio.value : "";
-        const reasonLabel = reasonCode ? REASON_LABELS[reasonCode] : "";
-        const reasonOther = reasonCode === "R9" ? otherTextarea.value.trim() : "";
-
-        const formData = new FormData();
-        formData.append("access_key", ACCESS_KEY);
-        formData.append("subject", "MerakiMe UNSUBSCRIBE request");
-        formData.append("from_name", "MerakiMe-unsubscribe");
-        formData.append("form_type", "unsubscribe");
-        formData.append("email", submittedEmail);
-        formData.append("name", firstName);
-        formData.append("market", market);
-        formData.append("campaign", campaign);
-        formData.append("reason_code", reasonCode);
-        formData.append("reason_label", reasonLabel);
-        formData.append("reason_other", reasonOther);
-        formData.append("source", "cold-email");
-        formData.append("submitted_at", new Date().toISOString());
-        formData.append("botcheck", "");
-
-        try {
-          const response = await fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            body: formData
-          });
-          const result = await response.json();
-
-          if (response.ok && result.success) {
-            showConfirmationState(submittedEmail, firstName, market, campaign, reasonCode);
-          } else {
-            throw new Error(result.message || "Submit failed");
-          }
-        } catch (err) {
-          unsubError.textContent =
-            `Something went wrong. Please email ${SUPPORT_EMAIL} with the word "unsubscribe" and we'll remove you.`;
-          unsubError.classList.remove("is-hidden");
-          unsubSubmitBtn.disabled = false;
-          unsubSubmitBtn.textContent = "Unsubscribe me";
-        }
-      });
-
-      function showConfirmationState(emailVal, nameVal, marketVal, campaignVal, reasonCode) {
-        stateForm.classList.add("is-hidden");
-        stateConfirm.classList.remove("is-hidden");
-
-        const confirmHeading = document.getElementById("confirmHeading");
-        const confirmBody = document.getElementById("confirmBody");
-        const confirmSorry = document.getElementById("confirmSorry");
-        const confirmThanks = document.getElementById("confirmThanks");
-
-        confirmBody.textContent =
-          `We'll remove ${emailVal} from our list within ${UNSUBSCRIBE_PROMISE_DAYS} business days. You won't get any more emails from us after that.`;
-
-        if (reasonCode === "R8") {
-          confirmSorry.classList.remove("is-hidden");
-        }
-        if (reasonCode === "R7" || reasonCode === "R8" || reasonCode === "R9") {
-          confirmThanks.classList.remove("is-hidden");
-        }
-
-        // Move focus to confirmation heading for accessibility
-        confirmHeading.focus();
-
-        // Second-shot panel for R1 to R6
-        const marketText = marketVal || "your market";
-        const SECOND_SHOTS = {
-          R1: {
-            message: `You already know how much time it takes. We run that same sweep across Facebook groups, X, LinkedIn, Instagram, TikTok, Reddit and Threads, and every lead links back to the original post. A free sample for ${marketText} shows what you'd get back.`,
-            type: "sample",
-            buttonLabel: "Send me the free sample"
-          },
-          R2: {
-            message: `Fair enough. We don't send general social media leads. We only include people who publicly said they're moving to or selling in ${marketText}, with a link to the post so you can judge for yourself.`,
-            type: "sample",
-            buttonLabel: "Send me the free sample"
-          },
-          R3: {
-            message: `Good problem to have. Realtors usually use us alongside referrals and past clients, not instead of them. If your pipeline slows down, you can see what a lead looks like any time.`,
-            type: "link",
-            buttonLabel: "See what a lead looks like"
-          },
-          R4: {
-            message: `We agree that bought lists are a bad bet. These aren't purchased: each lead is one person's public post or comment, with the link so you can check it yourself, and we replace any lead that isn't a fit.`,
-            type: "link",
-            buttonLabel: "See what a lead looks like"
-          },
-          R5: {
-            message: `That works. We're built to sit alongside other sources: one realtor per market, a flat fee per lead, no commission share, month-to-month. A free sample for ${marketText} costs nothing to compare.`,
-            type: "sample",
-            buttonLabel: "Send me the free sample"
-          },
-          R6: {
-            message: `Understood. There's no ad spend, no commission share and no contract, and the sample is free, so you can judge the quality before spending anything.`,
-            type: "sample",
-            buttonLabel: "Send me the free sample"
-          }
-        };
-
-        const shot = SECOND_SHOTS[reasonCode];
-        if (!shot) return;
-
-        const secondShotWrap = document.getElementById("secondShotWrap");
-        const secondShotPanel = document.getElementById("secondShotPanel");
-        const secondShotMessage = document.getElementById("secondShotMessage");
-        const secondShotActionWrap = document.getElementById("secondShotActionWrap");
-        const secondShotError = document.getElementById("secondShotError");
-
-        secondShotMessage.textContent = shot.message;
-        secondShotActionWrap.textContent = "";
-
-        if (shot.type === "link") {
-          const link = document.createElement("a");
-          link.className = "btn-secondary";
-          link.href = `${HOME_URL}#sample-lead`;
-          link.textContent = shot.buttonLabel;
-          secondShotActionWrap.appendChild(link);
-        } else if (!marketVal) {
-          // If market is missing, button becomes a plain link to the landing page form
-          const link = document.createElement("a");
-          link.className = "btn-secondary";
-          link.href = `${HOME_URL}#sample-form`;
-          link.textContent = shot.buttonLabel;
-          secondShotActionWrap.appendChild(link);
+      // Sticky header border on scroll
+      var header = document.getElementById('site-header');
+      function updateHeader() {
+        if (!header) return;
+        if (window.scrollY > 8) {
+          header.classList.add('is-scrolled');
         } else {
-          // One-click sample request POST
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "btn-secondary";
-          btn.textContent = shot.buttonLabel;
-
-          btn.addEventListener("click", async function () {
-            btn.disabled = true;
-            btn.textContent = "Sending...";
-            secondShotError.classList.add("is-hidden");
-            secondShotError.textContent = "";
-
-            const sampleData = new FormData();
-            sampleData.append("access_key", ACCESS_KEY);
-            sampleData.append("subject", "FREE SAMPLE REQUEST (from unsubscribe page)");
-            sampleData.append("from_name", "MerakiMe-unsubscribe");
-            sampleData.append("form_type", "sample_request_from_unsubscribe");
-            sampleData.append("email", emailVal);
-            sampleData.append("name", nameVal);
-            sampleData.append("market", marketVal);
-            sampleData.append("campaign", campaignVal);
-            sampleData.append("reason_code", reasonCode);
-            sampleData.append("submitted_at", new Date().toISOString());
-            sampleData.append("botcheck", "");
-
-            try {
-              const res = await fetch("https://api.web3forms.com/submit", {
-                method: "POST",
-                body: sampleData
-              });
-              const json = await res.json();
-
-              if (res.ok && json.success) {
-                secondShotPanel.textContent = "";
-                const doneMsg = document.createElement("p");
-                doneMsg.className = "second-shot-status";
-                doneMsg.textContent =
-                  `Done. We'll email your sample within ${SAMPLE_TURNAROUND_DAYS} business days. That's the only email you'll get from us.`;
-                secondShotPanel.appendChild(doneMsg);
-              } else {
-                throw new Error(json.message || "Failed");
-              }
-            } catch (e) {
-              secondShotError.textContent =
-                `Something went wrong. Reply to our email with the word "sample" and we'll send it over.`;
-              secondShotError.classList.remove("is-hidden");
-              btn.disabled = false;
-              btn.textContent = shot.buttonLabel;
-            }
-          });
-
-          secondShotActionWrap.appendChild(btn);
+          header.classList.remove('is-scrolled');
         }
-
-        secondShotWrap.classList.remove("is-hidden");
       }
-    }
-  </script>
+      updateHeader();
+      window.addEventListener('scroll', updateHeader, { passive: true });
 
+      // Mobile navigation toggle
+      var menuToggle = document.getElementById('menu-toggle');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener('click', function () {
+          var expanded = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', String(!expanded));
+          mobileNav.classList.toggle('is-open', !expanded);
+        });
+
+        var mobileLinks = mobileNav.querySelectorAll('a');
+        for (var i = 0; i < mobileLinks.length; i++) {
+          mobileLinks[i].addEventListener('click', function () {
+            menuToggle.setAttribute('aria-expanded', 'false');
+            mobileNav.classList.remove('is-open');
+          });
+        }
+      }
+
+      // Founder image fallback
+      var founderPhoto = document.getElementById('founder-photo');
+      var founderFallback = document.getElementById('founder-fallback');
+      if (founderPhoto && founderFallback) {
+        founderPhoto.addEventListener('error', function () {
+          founderPhoto.style.display = 'none';
+          founderFallback.style.display = 'flex';
+        });
+      }
+
+      // Reveal on scroll
+      var reveals = document.querySelectorAll('.reveal');
+      var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced || !('IntersectionObserver' in window)) {
+        for (var r = 0; r < reveals.length; r++) {
+          reveals[r].classList.add('is-visible');
+        }
+      } else {
+        var observer = new IntersectionObserver(function (entries, obs) {
+          for (var e = 0; e < entries.length; e++) {
+            if (entries[e].isIntersecting) {
+              entries[e].target.classList.add('is-visible');
+              obs.unobserve(entries[e].target);
+            }
+          }
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+        for (var j = 0; j < reveals.length; j++) {
+          observer.observe(reveals[j]);
+        }
+      }
+
+      // Progressive-enhancement form submit
+      var form = document.getElementById('lead-form');
+      var formContainer = document.getElementById('form-container');
+      var formStatus = document.getElementById('form-status');
+      if (form && formContainer && formStatus) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          var botcheck = form.querySelector('input[name="botcheck"]');
+          if (botcheck && botcheck.checked) {
+            return;
+          }
+
+          var submitBtn = form.querySelector('button[type="submit"]');
+          var originalText = submitBtn ? submitBtn.textContent : 'Send my request';
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending…';
+          }
+          formStatus.textContent = '';
+          formStatus.classList.remove('is-error');
+
+          var formData = new FormData(form);
+          fetch(form.action, {
+            method: 'POST',
+            headers: {
+              'Accept': 'application/json'
+            },
+            body: formData
+          })
+            .then(function (response) {
+              return response.json();
+            })
+            .then(function (data) {
+              if (data && data.success === true) {
+                var successBox = document.createElement('div');
+                successBox.className = 'form-success-box';
+                successBox.setAttribute('tabindex', '-1');
+                successBox.setAttribute('role', 'status');
+                successBox.setAttribute('aria-live', 'polite');
+                var p = document.createElement('p');
+                p.textContent = 'Thank you. Your request is in. We will reply to the email you gave us.';
+                successBox.appendChild(p);
+                formContainer.innerHTML = '';
+                formContainer.appendChild(successBox);
+                successBox.focus();
+              } else {
+                throw new Error('Submission failed');
+              }
+            })
+            .catch(function () {
+              formStatus.textContent = 'That did not go through. Please try again or email partnerships@merakime.com.';
+              formStatus.classList.add('is-error');
+              if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.textContent = originalText;
+              }
+            });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
